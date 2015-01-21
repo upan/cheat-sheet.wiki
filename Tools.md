@@ -36,9 +36,10 @@
 
 ### 数据库工具
 
-### SSH & FTP
+### Terminal && SSH & FTP
 * XShell
 * mRemoteNG
+* SecureCRT 
 
 
 ### Test
@@ -46,3 +47,7 @@
 
 ### Mac Tools
 * Go2Shell
+
+### 参考
+* http://rednaxelafx.iteye.com/blog/172816
+
