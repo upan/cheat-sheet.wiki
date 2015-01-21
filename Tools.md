@@ -15,4 +15,6 @@
 
 ### NoSQL
 * Redis
+  ** Redis DeskTop
 * MongoDB
+  ** MongoVUE
