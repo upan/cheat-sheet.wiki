@@ -19,5 +19,13 @@
    * Redis DeskTop
 * MongoDB
    * MongoVUE
+
+###文本编辑器
+* Sublime Text
+* EditPlus
+
+### Diff工具
+* Beyond Compare
+
 ### Test
 * AB
