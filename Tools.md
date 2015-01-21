@@ -3,7 +3,7 @@
 * JDK下载
 * IDE下载
     * IDEA
-    * Eclips
+    * Eclipse
 * Server下载
 
 ### .Net
