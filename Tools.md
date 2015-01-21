@@ -30,10 +30,13 @@
 ### 版本管理工具
 * Git
 * SVN
+
 ### 数据库工具
 
-### SSH
+### SSH & FTP
 * XShell
+* mRemoteNG
+
 
 ### Test
 * AB
