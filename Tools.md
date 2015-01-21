@@ -19,7 +19,7 @@
 
 ### NoSQL
 * Redis
-   * Redis DeskTop
+   * Redis Desktop Manager
 * MongoDB
    * MongoVUE
 
