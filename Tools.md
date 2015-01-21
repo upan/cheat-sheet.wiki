@@ -7,7 +7,7 @@
 Fidller
 HttpRequest
 HttpFox
-Firrbug
+Firebug
 
 ### NoSQL
 Redis
