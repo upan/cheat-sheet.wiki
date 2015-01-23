@@ -42,7 +42,8 @@
 * SecureCRT 
 * WinSCP
 * VNC(Client & Server)
-
+* Putty
+* wget
 
 ### Test
 * AB
@@ -57,8 +58,9 @@
 ### Mac Tools
 * Go2Shell
 
+### 包管理工具
+* yum
+
 ### 参考
 * http://rednaxelafx.iteye.com/blog/172816
 
-### 包管理工具
-* yum
