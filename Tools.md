@@ -44,6 +44,7 @@
 * VNC(Client & Server)
 * Putty
 * wget
+* iTerm2
 
 ### Test
 * AB
