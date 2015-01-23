@@ -40,10 +40,13 @@
 * XShell
 * mRemoteNG
 * SecureCRT 
+* WinSCP
+* VNC(Client & Server)
 
 
 ### Test
 * AB
+* LoadRuner
 
 ### System Monitor
 
