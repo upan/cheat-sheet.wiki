@@ -19,9 +19,9 @@
 
 ### NoSQL
 * Redis
-   * Redis Desktop Manager
+   * [Redis Desktop Manager](http://redisdesktop.com/)
 * MongoDB
-   * MongoVUE
+   * [MongoVUE](http://www.mongovue.com/)
 
 ###文本编辑器
 * Sublime Text
