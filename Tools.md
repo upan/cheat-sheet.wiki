@@ -35,6 +35,7 @@
 * SVN
 
 ### 数据库工具
+* [MySQLWorkbench](http://dev.mysql.com/downloads/workbench/)
 
 ### Terminal && SSH & FTP
 * XShell
