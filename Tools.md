@@ -11,11 +11,19 @@
 * [dotPeek](http://www.jetbrains.com/decompiler/) 免费的.Net反编译工具
 * VS常用插件
 
+### Python
+
+### Node
+
+### Scala
+
+### Golang
+
 ### Web
-* Fiddler 
+*  [Fiddler](http://www.telerik.com/fiddler) 调试代理工具 
 * HttpRequest
 * HttpFox
-* Firebug
+* [Firebug](https://getfirebug.com/) Firefox 浏览器下著名调试工具
 * IETester
 
 ### NoSQL
