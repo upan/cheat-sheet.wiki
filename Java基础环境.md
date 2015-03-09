@@ -3,7 +3,8 @@
 ## 一、 安装JDK
 版本：1.7.0_45
 下载链接：[http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html#jdk-7u45-oth-JPR](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase7-521261.html#jdk-7u45-oth-JPR)
-[配置]
+
+###[配置]
 * 在“系统变量”中，设置3项属性，JAVA_HOME,PATH,CLASSPATH(大小写无所谓),若已存在则点击“编辑”，不存在则点击“新建”；
 * JAVA_HOME指明JDK安装路径，就是刚才安装时所选择的路径C:\Program Files\Java\jdk1.6.0_35，此路径下包括lib，bin，jre等文件夹（此变量最好设置，因为以后运行tomcat，eclipse等都需要依*此变量）；
 * Path使得系统可以在任何路径下识别java命令，设为：%JAVA_HOME%/bin;%JAVA_HOME%/jre/bin
@@ -16,8 +17,9 @@
 下载地址：http://tortoisesvn.net
 建议版本：最新的
 ## 三、安装Maven
-下载地址：http://maven.apache.org/download.cgi
+下载地址：http://maven.apache.org/download.cgi  
 建议版本：最新的 (Binary zip)
+
 ###[配置]
 下载完成后将压缩包解压到某磁盘下。（例如：D:\apache-maven-3.2.3）,
 目录结构：
