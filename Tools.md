@@ -10,7 +10,7 @@
 ### .Net
 * [dotPeek](http://www.jetbrains.com/decompiler/) 免费的.Net反编译工具
 * VS常用插件
-
+* [开发工具和类库集之2014版](https://github.com/upan/mylink/wiki/%E8%80%81%E8%A1%A3%E7%9A%84%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E5%92%8C%E7%B1%BB%E5%BA%93%E9%9B%86%E4%B9%8B2014%E7%89%88)
 ### Python
 
 ### Node
