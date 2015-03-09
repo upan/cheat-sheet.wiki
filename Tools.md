@@ -5,7 +5,7 @@
     * IDEA
     * Eclipse
 * Server下载
-* [Maven 使用说明]()
+* [Maven 使用说明](https://github.com/upan/mylink/wiki/Maven-FAQ)
 
 ### .Net
 * [dotPeek](http://www.jetbrains.com/decompiler/) 免费的.Net反编译工具
