@@ -34,7 +34,7 @@
    * [MongoVUE](http://www.mongovue.com/)
 
 ###文本编辑器
-* Sublime Text
+* [Sublime Text](http://www.sublimetext.com/)
 * EditPlus
 
 ### Diff工具
