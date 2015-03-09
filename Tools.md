@@ -1,5 +1,6 @@
 
 ### Java
+* [Java基础环境搭建](https://github.com/upan/mylink/wiki/Java基础环境)
 * JDK下载
 * IDE下载
     * IDEA
