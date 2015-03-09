@@ -1,12 +1,12 @@
 好资源要分享
 原文 译者 唐尤华 翻译自 github akullpp
 
-构建
+###构建
 
 这里搜集了用来构建应用程序的工具。
 
-Apache Maven：Maven使用声明进行构建并进行依赖管理，偏向于使用约定而不是配置进行构建。Maven优于Apache Ant。后者采用了一种过程化的方式进行配置，所以维护起来相当困难。
-Gradle：Gradle采用增量构建。Gradle通过Groovy编程而不是传统的XML声明进行配置。Gradle可以很好地配合Maven进行依赖管理，并且把Ant脚本当作头等公民。
+* Apache Maven：Maven使用声明进行构建并进行依赖管理，偏向于使用约定而不是配置进行构建。Maven优于Apache Ant。后者采用了一种过程化的方式进行配置，所以维护起来相当困难。
+* Gradle：Gradle采用增量构建。Gradle通过Groovy编程而不是传统的XML声明进行配置。Gradle可以很好地配合Maven进行依赖管理，并且把Ant脚本当作头等公民。
 字节码操作
 
 编程操作Java字节码的函数库。
@@ -314,7 +314,7 @@ Ninja：Java全栈Web开发框架。非常稳固、快速和高效。
 Ratpack：一组Java开发函数库，用于构建快速、高效、可扩展且测试完备的HTTP应用程序。
 资源
 
-社区
+###社区
 
 活跃的讨论区。
 
@@ -336,43 +336,44 @@ Twitter
 
 值得关注的帐号。
 
-Adam Bien：自由职业者、作家、JavaONE明星演讲者、顾问、Java Champion。
-Antonio Goncalves：Java Champion、JUG Leader、Devoxx France、Java EE 6/7、JCP、作家。
-Arun Gupta：Java Champion、JavaONE明星演讲者、JUG Leader、Devoxx4Kids成员、Red Hatter。
-Bruno Borges：Oracle产品经理、Java Jock。
-Ed Burns：Oracle技术团队顾问。
-Eugen Paraschiv：Spring安全课程作者。
-James Weaver：Java、JavaFX、IoT开发者、作者和演讲者。
-Java EE：Java EE Twitter官方账号。
-Java Magazine：Java杂志官方账号。
-Java.net：Java.net官方账号。
-Java：Java Twitter官方账号。
-Javin Paul：知名Java博客作者。
-Lukas Eder：Data Geekery（jOOQ）创始人兼CEO。
-Mario Fusco：RedHatter、JUG协调、活跃讲师和作者。
-Mark Reinhold：Oracle首席架构师、Java平台开发组。
-Martijn Verburg：London JUG co-leader、演讲者、作家、Java Champion等。
-OpenJDK：OpenJDK官方账号。
-Reza Rahman：Java EE、GlassFish、WebLogic传道者、作家、演讲者、开源黑客。
-Simon Maple：Java Champion、virtualJUG创始人、LJC leader、RebelLabs作者。
-Stephen Colebourne： Java Champion、演讲者。
-Tim Boudreau：作家、NetBeans大牛。
-Trisha Gee：Java Champion、演讲者。
-网站
+* Adam Bien：自由职业者、作家、JavaONE明星演讲者、顾问、Java Champion。
+* Antonio Goncalves：Java Champion、JUG Leader、Devoxx France、Java EE 6/7、JCP、作家。
+* Arun Gupta：Java Champion、JavaONE明星演讲者、JUG Leader、Devoxx4Kids成员、Red Hatter。
+* Bruno Borges：Oracle产品经理、Java Jock。
+* Ed Burns：Oracle技术团队顾问。
+* Eugen Paraschiv：Spring安全课程作者。
+* James Weaver：Java、JavaFX、IoT开发者、作者和演讲者。
+* Java EE：Java EE Twitter官方账号。
+* Java Magazine：Java杂志官方账号。
+* Java.net：Java.net官方账号。
+* Java：Java Twitter官方账号。
+* Javin Paul：知名Java博客作者。
+* Lukas Eder：Data Geekery（jOOQ）创始人兼CEO。
+* Mario Fusco：RedHatter、JUG协调、活跃讲师和作者。
+* Mark Reinhold：Oracle首席架构师、Java平台开发组。
+* Martijn Verburg：London JUG co-leader、演讲者、作家、Java Champion等。
+* OpenJDK：OpenJDK官方账号。
+* Reza Rahman：Java EE、GlassFish、WebLogic传道者、作家、演讲者、开源黑客。
+* Simon Maple：Java Champion、virtualJUG创始人、LJC leader、RebelLabs作者。
+* Stephen Colebourne： Java Champion、演讲者。
+* Tim Boudreau：作家、NetBeans大牛。
+* Trisha Gee：Java Champion、演讲者。
 
+###网站
 值得阅读的网站。
 
-Google Java Style
-InfoQ
-Java Code Geeks
-Java.net
-Javalobby
-JavaWorld
-RebelLabs
-The Java Specialist’ Newsletter
-TheServerSide.com
-Thoughts On Java
-ImportNew（ImportNew 专注 Java 技术）
+* Google Java Style
+* InfoQ
+* Java Code Geeks
+* Java.net
+* Javalobby
+* JavaWorld
+* RebelLabs
+* The Java Specialist’ Newsletter
+* TheServerSide.com
+* Thoughts On Java
+* ImportNew（ImportNew 专注 Java 技术）
+
 java
 
 原文地址[http://www.importnew.com/14429.html](http://www.importnew.com/14429.html)
