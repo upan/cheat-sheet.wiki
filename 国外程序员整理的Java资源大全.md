@@ -51,62 +51,63 @@ Presto：针对大数据的分布式SQL查询引擎。
 Querydsl：针对Java的类型安全统一查询。
 日期和时间
 
-处理日期和时间的函数库。
+###处理日期和时间的函数库。
 
-Joda-Time：Java 8出现之前，它是日期、时间处理的标准函数库。
-Time4J：Java高级日期、时间函数库。
-依赖注入
+* Joda-Time：Java 8出现之前，它是日期、时间处理的标准函数库。
+* Time4J：Java高级日期、时间函数库。
+
+###依赖注入
 
 帮助代码实现控制反转模式的函数库。
 
-Dagger ：编译期的注入框架，没有使用反射，主要用于Android开发。
-Guice：轻量级注入框架，功能强大可与Dagger媲美。
-开发库
+* Dagger ：编译期的注入框架，没有使用反射，主要用于Android开发。
+* Guice：轻量级注入框架，功能强大可与Dagger媲美。
 
+###开发库
 从基础层次上改进开发流程。
 
-AspectJ：面向切面编程扩展，与程序无缝连接。
-Auto：源代码生成器集合。
-DCEVM：通过修改JVM，在运行时可无限次重定义已加载的类。OpenJDK 7、8已提供支持，详情可查看这个分支（fork）。
-JRebel：商用软件，无需重新部署可即时重新加载代码及配置。
-Lombok：代码生成器，旨在减少Java冗余代码。
-RxJava：使用JVM中可观察序列，创建异步、基于事件应用程序的函数库。
-Spring Loaded：另一个JVM类重载代理。
-vert.x：JVM多语言事件驱动应用框架。
-分布式应用
+* AspectJ：面向切面编程扩展，与程序无缝连接。
+* Auto：源代码生成器集合。
+* DCEVM：通过修改JVM，在运行时可无限次重定义已加载的类。OpenJDK 7、8已提供支持，详情可查看这个分支（fork）。
+* JRebel：商用软件，无需重新部署可即时重新加载代码及配置。
+* Lombok：代码生成器，旨在减少Java冗余代码。
+* RxJava：使用JVM中可观察序列，创建异步、基于事件应用程序的函数库。
+* Spring Loaded：另一个JVM类重载代理。
+* vert.x：JVM多语言事件驱动应用框架。
 
+###分布式应用
 用来开发分布式、具有容错性应用程序的函数库和框架。
 
-Akka：构建并发、分布式和具有容错功能的事件驱动应用程序所需的工具包和运行时。
-Apache Storm：分布式实时计算系统。
-Apache ZooKeeper：为大型分布式系统，使用分布式配置、同步和命名注册提供协调服务。
-Hazelcast：分布式、高可扩展性内存网格。
-Hystrix：为分布式系统提供延迟和容错处理。
-JGroups：一组提供可靠消息传输的工具包，可用来创建集群。集群中的节点可互相发送消息。
-Quasar：为JVM提供轻量级线程和Actor。
-发布
+* Akka：构建并发、分布式和具有容错功能的事件驱动应用程序所需的工具包和运行时。
+* Apache Storm：分布式实时计算系统。
+* Apache ZooKeeper：为大型分布式系统，使用分布式配置、同步和命名注册提供协调服务。
+* Hazelcast：分布式、高可扩展性内存网格。
+* Hystrix：为分布式系统提供延迟和容错处理。
+* JGroups：一组提供可靠消息传输的工具包，可用来创建集群。集群中的节点可互相发送消息。
+* Quasar：为JVM提供轻量级线程和Actor。
 
+###发布
 使用本机格式分发Java应用程序的工具。
 
-Bintray：对二进制发布进行版本控制，可与Maven或Gradle配合使用。
-IzPack：为跨平台部署建立授权工具。
-Launch4j：将JAR包装为小巧的Windows可执行文件。
-packr：将程序JAR、资源和JVM打包成Windows、Linux和Mac OS X的本机文件。
-文档处理
+* Bintray：对二进制发布进行版本控制，可与Maven或Gradle配合使用。
+* IzPack：为跨平台部署建立授权工具。
+* Launch4j：将JAR包装为小巧的Windows可执行文件。
+* packr：将程序JAR、资源和JVM打包成Windows、Linux和Mac OS X的本机文件。
 
+###文档处理
 用来处理Office格式文档的函数库。
 
-Apache POI：支持OOXML （XLSX、DOCX、PPTX）以及 OLE2 （XLS, DOC or PPT）格式的文档。
-jOpenDocument：处理OpenDocument格式文档。
-游戏开发
+* Apache POI：支持OOXML （XLSX、DOCX、PPTX）以及 OLE2 （XLS, DOC or PPT）格式的文档。
+* jOpenDocument：处理OpenDocument格式文档。
 
+###游戏开发
 游戏开发框架。
 
-jMonkeyEngine：支持现代3D开发的游戏引擎。
-libGDX：全面的跨平台高级开发框架。
-LWJGL：抽象了OpenGL、CL、AL等函数库的健壮框架。
-GUI
+* jMonkeyEngine：支持现代3D开发的游戏引擎。
+* libGDX：全面的跨平台高级开发框架。
+* LWJGL：抽象了OpenGL、CL、AL等函数库的健壮框架。
 
+###GUI
 用来创建现代图形用户界面的函数库。
 
 JavaFX：Swing的继承者。
