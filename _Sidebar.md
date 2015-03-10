@@ -14,5 +14,5 @@
 * [Javascript](https://github.com/upan/mylink/wiki/Javascript-Project)
 * [Python](https://github.com/upan/mylink/wiki/Python-Project)
 
-### 书籍
+### 其他
 * [Book](https://github.com/upan/mylink/wiki/Books)
