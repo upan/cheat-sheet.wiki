@@ -11,6 +11,7 @@
 ### 项目
 * [Java](https://github.com/upan/mylink/wiki/Java-Project)
 * [.Net](https://github.com/upan/mylink/wiki/.Net-Project)
+* [Javascript](https://github.com/upan/mylink/wiki/Javascript-Project)
 * [Python](https://github.com/upan/mylink/wiki/Python-Project)
 
 ### 书籍
