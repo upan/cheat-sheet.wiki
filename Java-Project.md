@@ -5,6 +5,10 @@ Java Project
 ### 爬虫
 * [Nutch](http://nutch.apache.org/)是一个开源Java 实现的搜索引擎。它提供了我们运行自己的搜索引擎所需的全部工具。
 
+### 分词、检索
+* Solr，Solr是一个高性能，采用Java5开发，基于Lucene的全文搜索服务器。用户可以通过http请求，向搜索引擎服务器提交一定格式的XML文件，生成索引；也可以通过Http Get操作提出查找请求，并得到XML格式的返回结果。
+* Lucene， Lucene 是一个基于 Java 的全文信息检索工具包，它不是一个完整的搜索应用程序，而是为你的应用程序提供索引和搜索功能。
+
 ### 计划任务
 * [Quartz](http://www.quartz-scheduler.org/)
 
