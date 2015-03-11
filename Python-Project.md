@@ -2,6 +2,7 @@
 
 ### Web
 * flask
+  * [awesome-flask](https://github.com/humiaozuzu/awesome-flask)
 
 
 ### 爬虫
@@ -12,3 +13,5 @@
 * [pyspider](https://github.com/binux/pyspider)国人开发的Python爬虫，文档地址[http://docs.pyspider.org/](http://docs.pyspider.org/)
 * beaytifulsoup
 * [pyquery](http://pyquery.org/)
+
+### 
