@@ -16,4 +16,4 @@
 
 ### 其他
 * [Book](https://github.com/upan/mylink/wiki/Books)
-* [awesome](https://github.com/upan/mylink/wiki/awesome)
+* [Awesome](https://github.com/upan/mylink/wiki/awesome)
