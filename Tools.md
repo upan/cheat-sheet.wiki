@@ -38,6 +38,9 @@
 * [Sublime Text](http://www.sublimetext.com/)
 * EditPlus
 
+### CI
+* [Jenkins](http://jenkins-ci.org/)
+
 ### Diff工具
 * Beyond Compare
 
