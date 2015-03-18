@@ -4,8 +4,8 @@ Java Project
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
 
 ### Spring
-* [Spring在线文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html)
-
+* [Spring文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html)
+* [SpringMVC文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html)
 ### MyBaits
 
 ### FreeMaker
