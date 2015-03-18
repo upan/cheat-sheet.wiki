@@ -8,7 +8,11 @@ Java Project
 * [SpringMVC文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html)
 ### MyBaits
 
-### FreeMaker
+### View
+* [FreeMaker](http://freemarker.org/),[中文文档](https://sourceforge.net/projects/freemarker/files/chinese-manual/FreeMarker_Manual_zh_CN.pdf/download)
+* [Velocity](http://velocity.apache.org/)
+
+
 ### Web框架
 
 ### 爬虫
