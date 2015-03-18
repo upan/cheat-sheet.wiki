@@ -34,7 +34,9 @@ Java Project
 * [SLF4J](http://www.slf4j.org/)：日志抽象层，需要与某个具体日志框架配合使用。
 
 ### 爬虫
-* [Nutch](http://nutch.apache.org/)是一个开源Java 实现的搜索引擎。它提供了我们运行自己的搜索引擎所需的全部工具。
+* [Nutch](http://nutch.apache.org/)是一个开源Java 实现的搜索引擎。它提供了我们运行自己的搜索引擎所需的全部工具。可用于生产环境的高度可扩展、可伸缩的网络爬虫。
+* Crawler4j：简单的轻量级爬虫。
+* JSoup ：刮取、解析、操作和清理HTML。
 
 ### 分词、检索
 * Solr，Solr是一个高性能，采用Java5开发，基于Lucene的全文搜索服务器。用户可以通过http请求，向搜索引擎服务器提交一定格式的XML文件，生成索引；也可以通过Http Get操作提出查找请求，并得到XML格式的返回结果。
