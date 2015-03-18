@@ -1,4 +1,7 @@
 Java Project
+### JDK
+* JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
+* JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
 
 ### Web框架
 
