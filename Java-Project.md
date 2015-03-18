@@ -24,6 +24,7 @@ Java Project
 
 ### IOC
 * Spring IOC
+* Guice：轻量级注入框架，功能强大。
 
 ### Json
 * [Jackson](http://jackson.codehaus.org/), Jackson 是一个 Java 用来处理 JSON 格式数据的类库，性能非常好。[在线文档](https://github.com/FasterXML/jackson-docs)。
