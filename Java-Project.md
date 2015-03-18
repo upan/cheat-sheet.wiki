@@ -6,7 +6,10 @@ Java Project
 ### Spring
 * [Spring文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html)
 * [SpringMVC文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html)
+
 ### MyBaits
+* [mybatis 文档](http://mybatis.github.io/mybatis-3/)
+* [mybatis 中文文档](http://mybatis.github.io/mybatis-3/zh/index.html)
 
 ### View
 * [FreeMaker](http://freemarker.org/),[中文文档](https://sourceforge.net/projects/freemarker/files/chinese-manual/FreeMarker_Manual_zh_CN.pdf/download)
