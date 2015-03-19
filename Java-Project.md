@@ -3,7 +3,12 @@ Java Project
 * JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
 * [Java 集合 UML图](http://static.karambelkar.info/static/java_collections/)
-
+~~~
+注：
+   作者绘制的Java Collection APIs ( List, Set, Queue, & Map)类图。点击类图可以查看大图。
+   这份列表兼容从JDK 1.0到JDK 7 (1.7)最新版本 
+   接口采用" 灰色"表示，抽象类用" 黄色"表示，实现类用" 绿色"表示。接口有列出它的方法和属性。但抽象类和实现类没有画出它们的方法和属性，可以从其实现的接口猜出。 
+~~~
 
 ### Spring
 * [Spring文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html)
@@ -14,11 +19,7 @@ Java Project
 * [Mybatis 中文文档](http://mybatis.github.io/mybatis-3/zh/index.html)
 * [MyBatis-spring 文档](http://mybatis.github.io/spring/)
 * [MyBatis-spring 中文文档](http://mybatis.github.io/spring/zh/)
-~~~
-   以下是作者绘制的Java Collection APIs ( List, Set, Queue, & Map)类图。点击类图可以查看大图。
-   这份列表兼容从JDK 1.0到JDK 7 (1.7)最新版本 
-   接口采用" 灰色"表示，抽象类用" 黄色"表示，实现类用" 绿色"表示。接口有列出它的方法和属性。但抽象类和实现类没有画出它们的方法和属性，可以从其实现的接口猜出。 
-~~~
+
 ### View
 * [FreeMaker](http://freemarker.org/),[中文文档](https://sourceforge.net/projects/freemarker/files/chinese-manual/FreeMarker_Manual_zh_CN.pdf/download)
 * [Velocity](http://velocity.apache.org/)
