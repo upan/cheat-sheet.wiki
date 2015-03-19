@@ -51,5 +51,6 @@ Java Project
 ### 其他
 * https://github.com/akullpp/awesome-java
 * 汉化副本[国外程序员整理的Java资源大全](https://github.com/upan/mylink/wiki/%E5%9B%BD%E5%A4%96%E7%A8%8B%E5%BA%8F%E5%91%98%E6%95%B4%E7%90%86%E7%9A%84Java%E8%B5%84%E6%BA%90%E5%A4%A7%E5%85%A8)
+* [Java常用库一览](https://github.com/upan/mylink/wiki/%E6%9C%80%E5%B8%B8%E7%94%A8%E7%9A%84Java%E5%BA%93%E4%B8%80%E8%A7%88)
 * http://www.iteye.com/blogs/subjects/javalib
 * http://news.cnblogs.com/n/513596/
