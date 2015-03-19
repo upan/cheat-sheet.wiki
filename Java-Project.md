@@ -2,6 +2,7 @@ Java Project
 ### JDK
 * JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
+* [Java 集合 UML](http://static.karambelkar.info/static/java_collections/)
 
 ### Spring
 * [Spring文档](http://docs.spring.io/spring/docs/current/spring-framework-reference/html/index.html)
