@@ -16,6 +16,16 @@
 
 然后，修改$TOMCAT_HOME/conf/server.xml，在Host配置段中添加类似于如下内容：
 ~~~
+      <Host name="localhost"  appBase="webapps"
+            unpackWARs="true" autoDeploy="true">
+          <Context path="/" docBase="my-app.war" debug="0" privileged="true" reloadable="true"/>
+        <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
+               prefix="localhost_access_log." suffix=".txt"
+               pattern="%h %l %u %t &quot;%r&quot; %s %b" />
+      </Host>
+~~~
+添加的内容为：
+~~~
 <Context path="/" docBase="my-app.war" debug="0" privileged="true" reloadable="true"/>
 ~~~
 其中，docBase参数标识的是war包的名称。
