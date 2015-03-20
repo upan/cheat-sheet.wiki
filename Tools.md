@@ -1,13 +1,6 @@
 
-### Java
-* [Java基础环境搭建](https://github.com/upan/mylink/wiki/Java基础环境)
-* JDK下载
-* IDE下载
-    * IDEA
-    * Eclipse
-* Server下载
-* [Maven 使用说明](https://github.com/upan/mylink/wiki/Maven-FAQ)
-* [Tomcat 项目部署配置说明](https://github.com/upan/mylink/wiki/Tomcat-Deploy)
+### Java 
+* [Java 工具单开一页](https://github.com/upan/mylink/wiki/Java-Tools)
 
 ### .Net
 * [dotPeek](http://www.jetbrains.com/decompiler/) 免费的.Net反编译工具
