@@ -61,10 +61,10 @@ path 属性设置为空，docBase属性设置为war包的名称。
 一、把war包解压，部署到除$TOMCAT_HOME/webapps以外的目录
 二、删除$TOMCAT_HOME/ webapps/ROOT目录下的所有文件
 三、在$TOMCAT_HOME/conf/Catalina/localhost目录下，新建一个ROOT.xml文件，写入类似于如下内容：
-
+~~~
     <?xml version='1.0' encoding='utf-8'?> 
     <Context path="/" docBase="/usr/local/tomcat-6.0/webdav" debug="0" privileged="true" reloadable="true"/> 
-
+~~~
 其中，docBase指向的是war包解压后的目录名称，需绝对路径。
 
 ### 修改Tomcat端口号
