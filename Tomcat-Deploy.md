@@ -21,3 +21,8 @@ xmlValidation="false" xmlNamespaceAware="false">
 ### 修改Tomcat端口号
 
 ### 启动和重启
+tomcat启动和关闭的脚本都在 **TOMCAT_HOME\bin\** 下。直接运行脚本即可实现启动和关闭。
+~~~
+    ./shutdown.sh #关闭当前 实例
+    ./startup.sh  #启动当前实例
+~~~
