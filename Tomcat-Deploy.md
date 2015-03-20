@@ -28,16 +28,45 @@
 ~~~
 <Context path="/" docBase="my-app.war" debug="0" privileged="true" reloadable="true"/>
 ~~~
-其中，docBase参数标识的是war包的名称。
+其中，docBase参数标识的是war包的名称。也可配置war包解压后的绝对路径。
 访问时，使用如下地址进行访问：http://ip:port/my-app
 
 ### 部署war包为独立项目
+
+有多重方式
+
+1.部署在 $TOMCAT_HOME/webapps 内
 在**$TOMCAT_HOME\conf\server.xml**中，找到如这句话：
 ~~~
 <Host name="localhost" appBase="webapps"
 unpackWARs="true" autoDeploy="true"
 xmlValidation="false" xmlNamespaceAware="false">
 ~~~
+
+目前在生产环境中是吧webapp部署在
+
+~~~
+<Host name="localhost"  appBase="webapps"
+            unpackWARs="true" autoDeploy="true">
+          <Context path="" docBase="air-report.war" debug="0" privileged="true" reloadable="true"/>
+        <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
+               prefix="localhost_access_log." suffix=".txt"
+               pattern="%h %l %u %t &quot;%r&quot; %s %b" />
+      </Host>
+~~~
+
+path 属性设置为空，docBase属性设置为war包的名称。
+
+2. 部署在$TOMCAT_HOME/webapps 外：
+一、把war包解压，部署到除$TOMCAT_HOME/webapps以外的目录
+二、删除$TOMCAT_HOME/ webapps/ROOT目录下的所有文件
+三、在$TOMCAT_HOME/conf/Catalina/localhost目录下，新建一个ROOT.xml文件，写入类似于如下内容：
+
+    <?xml version='1.0' encoding='utf-8'?> 
+    <Context path="/" docBase="/usr/local/tomcat-6.0/webdav" debug="0" privileged="true" reloadable="true"/> 
+
+其中，docBase指向的是war包解压后的目录名称，需绝对路径。
+
 ### 修改Tomcat端口号
 在$TOMCAT_HOME\conf\server.xml中，找到如这句话：
 ~~~
