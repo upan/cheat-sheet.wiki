@@ -15,4 +15,5 @@
 
 ### CI
 - [Maven 使用说明](https://github.com/upan/mylink/wiki/Maven-FAQ)
-- Jenkins
+- [Jenkins](http://jenkins-ci.org/), 持续集成工具
+- [Nexus](http://www.sonatype.org/nexus/) maven私有仓库
