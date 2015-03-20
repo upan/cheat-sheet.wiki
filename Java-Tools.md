@@ -3,9 +3,10 @@
 ### 基础
 * [Java基础环境搭建](https://github.com/upan/mylink/wiki/Java基础环境)
 * JDK下载
-* IDE下载
-    * IDEA
-    * Eclipse
+
+### IDE
+- IDEA
+- Eclipse
 
 ### 容器
 - [Tomcat 官网](http://tomcat.apache.org/)
