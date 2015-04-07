@@ -2,7 +2,8 @@ Linux Shell
 
 ### 运维常用命令
 
-### 查找命令
+### 文字处理
+- [grep](https://github.com/upan/mylink/wiki/grep)
 - [awk](https://github.com/upan/mylink/wiki/awk)
 
 ### 网络命令
