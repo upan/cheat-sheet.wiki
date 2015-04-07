@@ -45,3 +45,32 @@ operator:x:11:0:operator:/root:/sbin/nologin
 root:x:0:0:root:/root:/bin/bash
 operator:x:11:0:operator:/root:/sbin/nologin
 ~~~
+
+用 dmesg 列出核心信息，再以 grep 找出内含 eth 那行,要将捉到的关键字显色，且加上行号来表示：
+~~~
+[root@www ~]# dmesg | grep -n --color=auto 'eth'
+247:eth0: RealTek RTL8139 at 0xee846000, 00:90:cc:a6:34:84, IRQ 10
+248:eth0: Identified 8139 chip type 'RTL-8139C'
+294:eth0: link up, 100Mbps, full-duplex, lpa 0xC5E1
+305:eth0: no IPv6 routers present
+# 你会发现除了 eth 会有特殊颜色来表示之外，最前面还有行号喔！
+~~~
+在关键字的显示方面，grep 可以使用 --color=auto 来将关键字部分使用颜色显示。 这可是个很不错的功能啊！但是如果每次使用 grep 都得要自行加上 --color=auto 又显的很麻烦～ 此时那个好用的 alias 就得来处理一下啦！你可以在 ~/.bashrc 内加上这行：『alias grep='grep --color=auto'』再以『 source ~/.bashrc 』来立即生效即可喔！ 这样每次运行 grep 他都会自动帮你加上颜色显示啦
+
+用 dmesg 列出核心信息，再以 grep 找出内含 eth 那行,在关键字所在行的前两行与后三行也一起捉出来显示
+
+~~~
+[root@www ~]# dmesg | grep -n -A3 -B2 --color=auto 'eth'
+245-PCI: setting IRQ 10 as level-triggered
+246-ACPI: PCI Interrupt 0000:00:0e.0[A] -> Link [LNKB] ...
+247:eth0: RealTek RTL8139 at 0xee846000, 00:90:cc:a6:34:84, IRQ 10
+248:eth0: Identified 8139 chip type 'RTL-8139C'
+249-input: PC Speaker as /class/input/input2
+250-ACPI: PCI Interrupt 0000:00:01.4[B] -> Link [LNKB] ...
+251-hdb: ATAPI 48X DVD-ROM DVD-R-RAM CD-R/RW drive, 2048kB Cache, UDMA(66)
+# 如上所示，你会发现关键字 247 所在的前两行及 248 后三行也都被显示出来！
+# 这样可以让你将关键字前后数据捉出来进行分析啦！
+~~~
+
+
+
