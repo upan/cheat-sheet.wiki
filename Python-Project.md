@@ -14,4 +14,5 @@
 * beaytifulsoup
 * [pyquery](http://pyquery.org/)
 
-### 
+### 视频教程
+- [鱼C零基础入门 Python中文视频教程](http://www.he11oworld.com/python-shipinjiaocheng)
