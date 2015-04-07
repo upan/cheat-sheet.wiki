@@ -10,3 +10,6 @@ Linux Shell
 
 ### 参考
 [iptables的基本语法格式](http://www.cnblogs.com/ggjucheng/archive/2012/08/18/2645321.html)
+
+### 视频资料
+- [后盾网linux入门视频教程](http://www.he11oworld.com/linuxrmspjc)
