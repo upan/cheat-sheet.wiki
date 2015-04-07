@@ -2,6 +2,9 @@ Linux Shell
 
 ### 运维常用命令
 
+### 查找命令
+- [awk](https://github.com/upan/mylink/wiki/awk)
+
 ### 网络命令
 
 ### 参考
