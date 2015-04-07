@@ -15,3 +15,33 @@ Unix的grep家族包括grep、egrep和fgrep。egrep和fgrep的命令只跟grep�
 -v ：反向选择，亦即显示出没有 '搜寻字符串' 内容的那一行！
 --color=auto ：可以将找到的关键词部分加上颜色的显示喔！
 ~~~
+将/etc/passwd，有出现 root 的行取出来
+~~~
+# grep root /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+operator:x:11:0:operator:/root:/sbin/nologin
+### 或
+# cat /etc/passwd | grep root 
+root:x:0:0:root:/root:/bin/bash
+operator:x:11:0:operator:/root:/sbin/nologin
+~~~
+将/etc/passwd，有出现 root 的行取出来,同时显示这些行在/etc/passwd的行号
+~~~
+# grep -n root /etc/passwd
+1:root:x:0:0:root:/root:/bin/bash
+30:operator:x:11:0:operator:/root:/sbin/nologin
+~~~
+ 在关键字的显示方面，grep 可以使用 --color=auto 来将关键字部分使用颜色显示。 这可是个很不错的功能啊！但是如果每次使用 grep 都得要自行加上 --color=auto 又显的很麻烦～ 此时那个好用的 alias 就得来处理一下啦！你可以在 ~/.bashrc 内加上这行：『alias grep='grep --color=auto'』再以『 source ~/.bashrc 』来立即生效即可喔！ 这样每次运行 grep 他都会自动帮你加上颜色显示啦
+
+将/etc/passwd，将没有出现 root 的行取出来
+~~~
+# grep -v root /etc/passwd
+root:x:0:0:root:/root:/bin/bash
+operator:x:11:0:operator:/root:/sbin/nologin
+~~~
+将/etc/passwd，将没有出现 root 和nologin的行取出来
+~~~
+# grep -v root /etc/passwd | grep -v nologin
+root:x:0:0:root:/root:/bin/bash
+operator:x:11:0:operator:/root:/sbin/nologin
+~~~
