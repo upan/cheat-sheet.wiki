@@ -13,3 +13,5 @@ Linux Shell
 
 ### 视频资料
 - [后盾网linux入门视频教程](http://www.he11oworld.com/linuxrmspjc)
+- [黑马程序员Nginx大型网站优化技术公开课](http://www.he11oworld.com/xitong/fuwuqi/1414)
+- [尚观RHCE课程培训112集完整版](http://www.he11oworld.com/xitong/linux/1450)
