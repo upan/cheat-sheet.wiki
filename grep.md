@@ -72,5 +72,33 @@ operator:x:11:0:operator:/root:/sbin/nologin
 # 这样可以让你将关键字前后数据捉出来进行分析啦！
 ~~~
 
+根据文件内容递归查找目录
+~~~
+# grep ‘energywise’ *           #在当前目录搜索带'energywise'行的文件
 
+# grep -r ‘energywise’ *        #在当前目录及其子目录下搜索'energywise'行的文件
+# grep -l -r ‘energywise’ *     #在当前目录及其子目录下搜索'energywise'行的文件，但是不显示匹配的行，只显示匹配的文件
+~~~
+这几个命令很使用，是查找文件的利器。
 
+### grep与正则表达式
+字符类
+
+字符类的搜索：如果我想要搜寻 test 或 taste 这两个单字时，可以发现到，其实她们有共通的 't?st' 存在～这个时候，我可以这样来搜寻：
+~~~
+[root@www ~]# grep -n 't[ae]st' regular_express.txt
+8:I can't finish the test.
+9:Oh! The soup taste good.
+~~~
+其实 [] 里面不论有几个字节，他都谨代表某『一个』字节， 所以，上面的例子说明了，我需要的字串是『tast』或『test』两个字串而已！
+
+ 
+
+字符类的反向选择 [^] ：如果想要搜索到有 oo 的行，但不想要 oo 前面有 g，如下
+~~~
+[root@www ~]# grep -n '[^g]oo' regular_express.txt
+2:apple is my favorite food.
+3:Football game is not use feet only.
+18:google is the best tools for search keyword.
+19:goooooogle yes!
+~~~
