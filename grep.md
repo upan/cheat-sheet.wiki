@@ -102,3 +102,85 @@ operator:x:11:0:operator:/root:/sbin/nologin
 18:google is the best tools for search keyword.
 19:goooooogle yes!
 ~~~
+第 2,3 行没有疑问，因为 foo 与 Foo 均可被接受！
+
+但是第 18 行明明有 google 的 goo 啊～别忘记了，因为该行后面出现了 tool 的 too 啊！所以该行也被列出来～ 也就是说， 18 行里面虽然出现了我们所不要的项目 (goo) 但是由於有需要的项目 (too) ， 因此，是符合字串搜寻的喔！
+
+至於第 19 行，同样的，因为 goooooogle 里面的 oo 前面可能是 o ，例如： go(ooo)oogle ，所以，这一行也是符合需求的！
+
+字符类的连续：再来，假设我 oo 前面不想要有小写字节，所以，我可以这样写 [^abcd....z]oo ， 但是这样似乎不怎么方便，由於小写字节的 ASCII 上编码的顺序是连续的， 因此，我们可以将之简化为底下这样：
+~~~
+[root@www ~]# grep -n '[^a-z]oo' regular_express.txt
+3:Football game is not use feet only.
+~~~
+
+也就是说，当我们在一组集合字节中，如果该字节组是连续的，例如大写英文/小写英文/数字等等， 就可以使用[a-z],[A-Z],[0-9]等方式来书写，那么如果我们的要求字串是数字与英文呢？ 呵呵！就将他全部写在一起，变成：[a-zA-Z0-9]。
+
+我们要取得有数字的那一行，就这样：
+~~~
+[root@www ~]# grep -n '[0-9]' regular_express.txt
+5:However, this dress is about $ 3183 dollars.
+15:You are the best is mean you are the no. 1.
+~~~
+行首与行尾字节 ^ $
+行首字符：如果我想要让 the 只在行首列出呢？ 这个时候就得要使用定位字节了！我们可以这样做：
+~~~
+[root@www ~]# grep -n '^the' regular_express.txt
+12:the symbol '*' is represented as start.
+~~~
+
+此时，就只剩下第 12 行，因为只有第 12 行的行首是 the 开头啊～此外， 如果我想要开头是小写字节的那一行就列出呢？可以这样：
+~~~
+[root@www ~]# grep -n '^[a-z]' regular_express.txt
+2:apple is my favorite food.
+4:this dress doesn't fit me.
+10:motorcycle is cheap than car.
+12:the symbol '*' is represented as start.
+18:google is the best tools for search keyword.
+19:goooooogle yes!
+20:go! go! Let's go.
+~~~
+如果我不想要开头是英文字母，则可以是这样：
+~~~
+[root@www ~]# grep -n '^[^a-zA-Z]' regular_express.txt
+1:"Open Source" is a good mechanism to develop programs.
+21:# I am VBird
+~~~
+^ 符号，在字符类符号(括号[])之内与之外是不同的！ 在 [] 内代表『反向选择』，在 [] 之外则代表定位在行首的意义！
+
+ 
+
+那如果我想要找出来，行尾结束为小数点 (.) 的那一行：
+
+~~~
+[root@www ~]# grep -n '\.$' regular_express.txt
+1:"Open Source" is a good mechanism to develop programs.
+2:apple is my favorite food.
+3:Football game is not use feet only.
+4:this dress doesn't fit me.
+10:motorcycle is cheap than car.
+11:This window is clear.
+12:the symbol '*' is represented as start.
+15:You are the best is mean you are the no. 1.
+16:The world <Happy> is the same with "glad".
+17:I like dog.
+18:google is the best tools for search keyword.
+20:go! go! Let's go.
+~~~
+
+特别注意到，因为小数点具有其他意义(底下会介绍)，所以必须要使用转义字符(\)来加以解除其特殊意义！
+
+找出空白行：
+
+~~~
+[root@www ~]# grep -n '^$' regular_express.txt
+22:
+~~~
+因为只有行首跟行尾 (^$)，所以，这样就可以找出空白行啦！
+
+ 
+
+任意一个字节 . 与重复字节 *
+这两个符号在正则表达式的意义如下：
+> . (小数点)：代表『一定有一个任意字节』的意思；
+> * (星号)：代表『重复前一个字符， 0 到无穷多次』的意思，为组合形态
