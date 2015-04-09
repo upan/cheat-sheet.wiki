@@ -13,6 +13,7 @@
 * [.Net](https://github.com/upan/mylink/wiki/.Net-Project)
 * [Javascript](https://github.com/upan/mylink/wiki/Javascript-Project)
 * [Python](https://github.com/upan/mylink/wiki/Python-Project)
+* [NoSQL](https://github.com/upan/mylink/wiki/NoSQL)
 
 ### 其他
 * [Book](https://github.com/upan/mylink/wiki/Books)
