@@ -1,3 +1,3 @@
 
 
-[awesome](https://github.com/setkeh/Awesome)
+[awesome](https://github.com/sindresorhus/awesome)
