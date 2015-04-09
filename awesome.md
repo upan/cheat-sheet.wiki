@@ -1,3 +1,7 @@
 
 
-[awesome](https://github.com/sindresorhus/awesome)
+- [awesome](https://github.com/sindresorhus/awesome),各种汇总
+- [awesome-java](https://github.com/akullpp/awesome-java)
+- [Awesome .NET!](https://github.com/quozd/awesome-dotnet)
+- [Awesome Python](https://github.com/vinta/awesome-python)
+- [Awesome JavaScript](https://github.com/sorrycc/awesome-javascript)
