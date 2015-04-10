@@ -4,6 +4,7 @@
 - [Redis 中文文档](http://www.redis.cn/documentation.html)
 - [Redis 命令速记](http://www.redis.cn/commands.html)
 - [Redis 命令参考](http://redis.readthedocs.org/en/latest/index.html)
+- [Redis学习手册](http://www.cnblogs.com/stephen-liu74/archive/2012/02/27/2370212.html)
 
 ### Memcached
 
