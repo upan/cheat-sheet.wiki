@@ -76,6 +76,7 @@
 
 ### 包管理工具
 * yum
+* apt-get
 
 ### 参考
 * http://rednaxelafx.iteye.com/blog/172816
