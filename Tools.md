@@ -35,6 +35,12 @@
 ### CI
 * [Jenkins](http://jenkins-ci.org/)
 
+### 负载均衡和反向代理
+- Squid
+- Varnish
+- HAProxy （+ keepalived）
+- Nginx
+
 ### Diff工具
 * Beyond Compare
 
