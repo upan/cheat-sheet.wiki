@@ -1,7 +1,7 @@
 ### 文档
 - [Python 2 官方文档](https://docs.python.org/2/library/index.html)
 - [Python 3 官方文档](https://docs.python.org/3/library/index.html)
-- [Python教程](http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/0013868321590543ff305fb9f9949f08d760883cc243812000)
+- [廖雪峰的Python教程](http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/0013868321590543ff305fb9f9949f08d760883cc243812000)
 
 ### Web
 * flask
