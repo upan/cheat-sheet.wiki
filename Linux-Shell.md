@@ -12,7 +12,7 @@ Linux Shell
 [iptables的基本语法格式](http://www.cnblogs.com/ggjucheng/archive/2012/08/18/2645321.html)
 
 ### 教程
--[搭建 CentOS 6 服务器收藏](http://www.iteye.com/blogs/subjects/centossrv)
+- [搭建 CentOS 6 服务器收藏](http://www.iteye.com/blogs/subjects/centossrv)
 
 ### 视频资料
 - [后盾网linux入门视频教程](http://www.he11oworld.com/linuxrmspjc)
