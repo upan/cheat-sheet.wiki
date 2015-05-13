@@ -48,6 +48,10 @@ Java Project
 * Crawler4j：简单的轻量级爬虫。
 * JSoup ：刮取、解析、操作和清理HTML。
 
+# 压力测试
+- [Jmeter](http://jmeter.apache.org/)
+- [Jmeter性能测试 入门](http://www.cnblogs.com/TankXiao/p/4045439.html)
+
 ### 分词、检索
 * Solr，Solr是一个高性能，采用Java5开发，基于Lucene的全文搜索服务器。用户可以通过http请求，向搜索引擎服务器提交一定格式的XML文件，生成索引；也可以通过Http Get操作提出查找请求，并得到XML格式的返回结果。
 * Lucene， Lucene 是一个基于 Java 的全文信息检索工具包，它不是一个完整的搜索应用程序，而是为你的应用程序提供索引和搜索功能。
