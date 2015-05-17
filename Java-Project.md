@@ -10,8 +10,11 @@ Java Project
    接口采用" 灰色"表示，抽象类用" 黄色"表示，实现类用" 绿色"表示。接口有列出它的方法和属性。但抽象类和实现类没有画出它们的方法和属性，可以从其实现的接口猜出。 
 ~~~
 
-### Java 线程
+
+### Java专题
+- [Java 核心技术专题](http://www.ibm.com/developerworks/cn/java/coretech/?ca=j-r#show-hide)
 - [Java多线程编程总结 ](http://lavasoft.blog.51cto.com/62575/27069/)
+- [Java 多线程与并发编程专题](http://www.ibm.com/developerworks/cn/java/j-concurrent/?ca=j-r)
 
 ### Spring
 * [Spring 源码 github](https://github.com/spring-projects/spring-framework)
