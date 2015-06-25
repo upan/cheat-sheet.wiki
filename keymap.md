@@ -38,8 +38,8 @@
 * CTRL+E 最近打开的文件
 * F3 向下查找关键字出现位置
 * SHIFT+F3 向上一个关键字出现位置
-* F4 查找变量来源
-* Alt +F7 可以帮你找到你的函数或者变量或者类的所有引用到的地方★
+* F4 查找变量来源  ★
+* Alt +F7 可以帮你找到你的函数或者变量或者类的所有引用到的地方 ★
 * CTRL+ALT+F7 选中的字符查找工程出现的地方 ★
 * CTRL+SHIFT+O 弹出显示查找内容
 
@@ -79,8 +79,14 @@
 * CTRL+ALT ←/→ 返回上次编辑的位置
 * ALT+ ↑/↓ 在方法间快速移动定位
 * SHIFT+F6 重构-重命名  ★
+* Ctrl+Shift+Space，自动补全代码   ★
+* Ctrl+空格，代码提示  ★
 * CTRL+SHIFT+UP/DOWN 代码向上/下移动。
 * CTRL+UP/DOWN 光标跳转到第一行或最后一行下
 * ALT + Insert 在类中各种生成器，在目录上新建各种文件  ★
 * Ctrl + Alt + L 格式化代码
+
+
+#### 参考
+[IntelliJ IDEA 使用心得与常用快捷键](http://www.blogjava.net/rockblue1988/archive/2014/10/24/418994.html)
 
