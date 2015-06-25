@@ -54,6 +54,26 @@
 * CTRL+J 自动代码
 * CTRL+ALT+T 把选中的代码放在 TRY{} IF{} ELSE{} 里
 
+#### 复制快捷方式
+* CTRL+D 复制行
+* CTRL+X 剪切,删除行
 
+#### 编辑与重构快捷方式
+* CIRL+U 大小写切换
+* CTRL+Z 倒退
+* CTRL+SHIFT+Z 向前
+* CTRL+ALT+F12 资源管理器打开文件夹
+* ALT+F1 查找文件所在目录位置
+* SHIFT+ALT+INSERT 竖编辑模式
+* CTRL+/ 注释//
+* CTRL+SHIFT+/ 注释/*...*/
+* CTRL+W 选中代码，连续按会有其他效果
+* CTRL+B 快速打开光标处的类或方法
+* ALT+ ←/→ 切换代码视图
+* CTRL+ALT ←/→ 返回上次编辑的位置
+* ALT+ ↑/↓ 在方法间快速移动定位
+* SHIFT+F6 重构-重命名
+* CTRL+SHIFT+UP/DOWN 代码向上/下移动。
+* CTRL+UP/DOWN 光标跳转到第一行或最后一行下
 
 
