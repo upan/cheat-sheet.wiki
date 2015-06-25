@@ -44,18 +44,18 @@
 * CTRL+SHIFT+O 弹出显示查找内容
 
 #### 自动代码
-* ALT+回车 导入包,自动修正
-* CTRL+ALT+L 格式化代码
+* ALT+回车 导入包,自动修正 ★
+* CTRL+ALT+L 格式化代码 
 * CTRL+ALT+I 自动缩进
 * CTRL+ALT+O 优化导入的类和包
 * ALT+INSERT 生成代码(如GET,SET方法,构造函数等)
-* CTRL+E 最近更改的代码
-* CTRL+SHIFT+SPACE 自动补全代码
+* CTRL+E 最近更改的代码 
+* CTRL+SHIFT+SPACE 自动补全代码★★
 * CTRL+空格 代码提示
 * CTRL+ALT+SPACE 类名或接口名提示
-* CTRL+P 方法参数提示
+* CTRL+P 方法参数提示  ★★★★
 * CTRL+J 自动代码
-* CTRL+ALT+T 把选中的代码放在 TRY{} IF{} ELSE{} 里
+* CTRL+ALT+T 把选中的代码放在 TRY{} IF{} ELSE{} 里 ★★★
 
 #### 复制快捷方式
 * CTRL+D 复制当前行到下一行 ★
