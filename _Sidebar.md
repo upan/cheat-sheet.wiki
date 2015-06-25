@@ -19,3 +19,4 @@
 * [Book](https://github.com/upan/mylink/wiki/Books)
 * [Awesome](https://github.com/upan/mylink/wiki/awesome)
 * [OPS](https://github.com/upan/mylink/wiki/OPS)
+* [快捷键](https://github.com/upan/mylink/wiki/keymap)
