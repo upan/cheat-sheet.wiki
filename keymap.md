@@ -90,4 +90,4 @@
 #### 参考
 [IntelliJ IDEA 使用心得与常用快捷键](http://www.blogjava.net/rockblue1988/archive/2014/10/24/418994.html)
 [Intellij IDEA 快捷键大全](http://www.open-open.com/lib/view/open1396578860887.html)
-
+[十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
