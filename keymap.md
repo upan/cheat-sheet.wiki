@@ -62,7 +62,7 @@
 * CTRL+X 剪切,删除行
 
 #### 编辑与重构快捷方式
-* Ctrl +Alt +T ，将选中的代码用 if、try/catch 等包围起来很实用 ★★★
+* Ctrl +Alt +T ，把选中的代码放在 TRY{} IF{} ELSE{} 里,很实用 ★★★
 * Shift +Enter 另起一行 ★
 * Ctrl + R 当前文件替换特定内容  ★
 * Shift + Ctrl + R 当前项目替换特定内容
@@ -89,6 +89,7 @@
 
 
 #### 参考
+* [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
 * [IntelliJ IDEA 使用心得与常用快捷键](http://www.blogjava.net/rockblue1988/archive/2014/10/24/418994.html)
 * [Intellij IDEA 快捷键大全](http://www.open-open.com/lib/view/open1396578860887.html)
 * [十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
