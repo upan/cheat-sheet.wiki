@@ -62,6 +62,7 @@
 * CTRL+X 剪切,删除行
 
 #### 编辑与重构快捷方式
+* Ctrl +Alt +T ，将选中的代码用 if、try/catch 等包围起来很实用 ★★★
 * Shift +Enter 另起一行 ★
 * Ctrl + R 当前文件替换特定内容  ★
 * Shift + Ctrl + R 当前项目替换特定内容
