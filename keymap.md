@@ -84,7 +84,7 @@
 * Ctrl+空格，代码提示  ★
 * CTRL+SHIFT+UP/DOWN 代码向上/下移动。
 * CTRL+UP/DOWN 光标跳转到第一行或最后一行下
-* ALT + Insert 在类中各种生成器，在目录上新建各种文件  ★
+* ALT + Insert 在类中各种生成器，在目录上新建各种文件  ★★★★★
 * Ctrl + Alt + L 格式化代码
 
 
