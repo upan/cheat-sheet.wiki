@@ -8,6 +8,9 @@ Linux Shell
 
 ### 网络命令
 
+### SSH
+[SSh服务器及客户端配置](https://github.com/upan/mylink/wiki/ssh)
+
 ### 参考
 [iptables的基本语法格式](http://www.cnblogs.com/ggjucheng/archive/2012/08/18/2645321.html)
 
