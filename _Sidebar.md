@@ -7,6 +7,7 @@
 
 ### 命令
 * [Shell](https://github.com/upan/mylink/wiki/Linux-Shell)
+* [Git](https://github.com/upan/mylink/wiki/Git)
 
 ### 项目
 * [Java](https://github.com/upan/mylink/wiki/Java-Project)
