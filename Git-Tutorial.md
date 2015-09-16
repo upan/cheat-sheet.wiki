@@ -8,5 +8,5 @@
 * [Git 使用规范流程](http://www.ruanyifeng.com/blog/2015/08/git-use-process.html)
 * [Git分支管理策略](http://www.ruanyifeng.com/blog/2012/07/git.html)
 
-
-1
+### 廖雪峰 Git教程
+* [Git教程](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
