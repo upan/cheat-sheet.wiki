@@ -1,5 +1,8 @@
 ### Git Tutorial
 
+### git book
+* [git-Book](http://git-scm.com/book/zh/v1)
+
 ### git - 简明指南
 * [git - 简明指南](http://rogerdudler.github.io/git-guide/index.zh.html)
 
