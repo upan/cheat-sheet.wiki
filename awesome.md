@@ -6,3 +6,4 @@
 - [Awesome Python](https://github.com/vinta/awesome-python)
 - [Awesome JavaScript](https://github.com/sorrycc/awesome-javascript)
 - [Awesome Go](https://github.com/avelino/awesome-go)
+- [awesome-flask](https://github.com/humiaozuzu/awesome-flask)
