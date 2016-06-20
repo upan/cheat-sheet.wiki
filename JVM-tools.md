@@ -56,10 +56,10 @@ CPU的监控可以采用top、dstat、jconsole或visualvm等工具。
 
 - 1、内存分配（可以通过JVM参数：-Xms 和 -Xmx 指定）
  新生代：包含Eden区和Survivor区，空间大小可以通过JVM参数：-Xmn或者-XX:NewRatio指定。
-Eden：新创建的对象向Eden区申请内存空间
-Survivor：一个起缓冲作用的内存区域，包含两块同样大小的内存空间，两块空间交替使用，完成新生代对象到老生代的转移。两块空间分别为：from space 和 to space。Survivor的空间大小可以通过JVM参数：SurvivorRatio指定。
-from space
-to space
+  - Eden：新创建的对象向Eden区申请内存空间
+  - Survivor：一个起缓冲作用的内存区域，包含两块同样大小的内存空间，两块空间交替使用，完成新生代对象到老生代的转移。两块空间分别为：from space 和 to space。Survivor的空间大小可以通过JVM参数：SurvivorRatio指定。
+  - from space
+  - to space
 
 老生代：新生代中的对象经过了指定的回收次数，仍无法被gc回收释放其内存，则被转移到老生代。空间大小 = 堆大小 - 新生代大小。-XX:MaxTenuringThreshold可以指定对象回收次数，如果设置为0的话,则年轻代对象不经过Survivor区,直接进入年老代。
 
@@ -82,13 +82,11 @@ JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采�
     - a. client, server模式默认GC策略
 
 |类型| 新生代| 年老代和持久代  |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| :-----:|
 | client| 串行GC| 串行GC |
 |server|并行回收GC|Parallel Mark Sweep GC|
 
-	
-client	串行GC	串行GC
-server	并行回收GC	Parallel Mark Sweep GC
+
     b.GC组合方式
 
 
