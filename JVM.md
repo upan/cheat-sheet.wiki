@@ -5,3 +5,4 @@ JVM相关
 - [JVM 调优](https://github.com/upan/cheat-sheet/wiki/jvm-optimize)
 - [Java 内存模型](https://github.com/upan/cheat-sheet/wiki/java-memory-model)
 - [JVM监控与优化工具](https://github.com/upan/cheat-sheet/wiki/JVM-tools)
+- [JVM Internals](http://blog.jamesdbloom.com/JVMInternals.html)
