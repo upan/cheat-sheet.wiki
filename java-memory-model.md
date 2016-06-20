@@ -27,4 +27,8 @@
 ### 堆-新生代 （Young Generation）
 相关启动参数：
 * -Xmn设置新生代内存大小，增大年轻代后，将会减小老年代大小，此值对系统吸能影响较大，Sun 官方推荐配置为整个堆的3/8
-* -XX:SurvivorRatio 设置Eden与Survivor 空间的大小比例，这只为8，则两个Survivor区
+* -XX:SurvivorRatio 设置Eden与Survivor 空间的大小比例，这只为8，则两个Survivor区Survivor区与一个Eden区的比值为2：8，一个Survivor区栈整个年清代的1/10
+* -XX:NewRatio 年轻代（包括Eden和两个Survivor区）与老年代的壁纸（除去持久代），4 标识年清代与年老代的所占比值为1:4,年轻代占整个堆的1/5,Xms=Xmx 并且设置了Xmn的情况下，该参数不需要设置
+
+### 堆-老年代（Old Generation）
+当Old区控件不够时，JVM会在Old区进行major collection，完成垃圾收集后，若Survivor及 Old区任然无法存放从Eden复制过来的部分对象，导致JVM无法在Eden区为新对象创建内存区域，则出现“Out of memory错误”
