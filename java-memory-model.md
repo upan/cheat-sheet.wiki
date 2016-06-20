@@ -31,8 +31,8 @@ JVM对栈的操作有两种：以帧为单位的压栈和出栈操作。
 
 相关启动参数
 
-* -XX:PermSize 设置Perm区的初始大小，默认物理内存的1/64
-* -XX:MaxPermSize 设置Perm区的最大值，物理内存的1/4
+* -XX:PermSize  设置Perm区的初始大小，默认物理内存的1/64
+* -XX:MaxPermSize  设置Perm区的最大值，物理内存的1/4
 
 
 ### 堆（Heap）
@@ -49,7 +49,7 @@ Java堆（Java Heap）是Java虚拟机所管理的内存中最大的一块。Jav
 又分为：Eden区和Survivor区，Survivor区有分为From Space和To Space。Eden区是对象最初分配到的地方；默认情况下，From Space和To Space的区域大小相等。JVM进行Minor GC时，将Eden中还存活的对象拷贝到Survivor区中，还会将Survivor区中还存活的对象拷贝到Tenured区中。在这种GC模式下，JVM为了提升GC效率， 将Survivor区分为From Space和To Space，这样就可以将对象回收和对象晋升分离开来。
 
 相关启动参数：
-* -Xmn设置新生代内存大小，增大年轻代后，将会减小老年代大小，此值对系统吸能影响较大，Sun 官方推荐配置为整个堆的3/8
+* -Xmn  设置新生代内存大小，增大年轻代后，将会减小老年代大小，此值对系统吸能影响较大，Sun 官方推荐配置为整个堆的3/8
 * -XX:SurvivorRatio 设置Eden与Survivor 空间的大小比例，这只为8，则两个Survivor区Survivor区与一个Eden区的比值为2：8，一个Survivor区栈整个年清代的1/10
 * -XX:NewRatio 年轻代（包括Eden和两个Survivor区）与老年代的壁纸（除去持久代），4 标识年清代与年老代的所占比值为1:4,年轻代占整个堆的1/5,Xms=Xmx 并且设置了Xmn的情况下，该参数不需要设置
 
