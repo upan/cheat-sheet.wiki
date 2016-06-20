@@ -76,12 +76,10 @@ JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采�
   -老生代
     - Serial MSC：串行
     - Parallel MSC：并行
-
--CMS：并发
+    - CMS：并发
 
     垃圾回收机制的指定方式：
-
-    a. client, server模式默认GC策略
+    - a. client, server模式默认GC策略
 
 
 新生代	年老代和持久代
