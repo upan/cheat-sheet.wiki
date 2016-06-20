@@ -71,7 +71,7 @@ JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采�
   - 新生代
     - Serial：串行，单线程回收垃圾
     - Parallel Scavenge：并行回收，多线程回收垃圾
-    -ParNew：并行，与年老代的CMS配合使用
+    - ParNew：并行，与年老代的CMS配合使用
 
   -老生代
     - Serial MSC：串行
@@ -80,16 +80,15 @@ JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采�
 
     垃圾回收机制的指定方式：
     - a. client, server模式默认GC策略
+|        | 新生代| 年老代和持久代  |
+| ------------- |:-------------:| -----:|
+| client         | 串行GC    | 串行GC |
+|server|并行回收GC|Parallel Mark Sweep GC|
 
-
-新生代	年老代和持久代
+	
 client	串行GC	串行GC
 server	并行回收GC	Parallel Mark Sweep GC
     b.GC组合方式
-
-
-
-
 
 
 
