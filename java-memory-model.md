@@ -46,6 +46,8 @@ Java堆（Java Heap）是Java虚拟机所管理的内存中最大的一块。Jav
 * -XX:PretenureSizeThreshold 设置超过指定大小的对象直接分配在老年代
 
 ### 堆-新生代 （Young Generation）
+又分为：Eden区和Survivor区，Survivor区有分为From Space和To Space。Eden区是对象最初分配到的地方；默认情况下，From Space和To Space的区域大小相等。JVM进行Minor GC时，将Eden中还存活的对象拷贝到Survivor区中，还会将Survivor区中还存活的对象拷贝到Tenured区中。在这种GC模式下，JVM为了提升GC效率， 将Survivor区分为From Space和To Space，这样就可以将对象回收和对象晋升分离开来。
+
 相关启动参数：
 * -Xmn设置新生代内存大小，增大年轻代后，将会减小老年代大小，此值对系统吸能影响较大，Sun 官方推荐配置为整个堆的3/8
 * -XX:SurvivorRatio 设置Eden与Survivor 空间的大小比例，这只为8，则两个Survivor区Survivor区与一个Eden区的比值为2：8，一个Survivor区栈整个年清代的1/10
