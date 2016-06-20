@@ -36,6 +36,8 @@ JVM对栈的操作有两种：以帧为单位的压栈和出栈操作。
 
 
 ### 堆（Heap）
+Java堆（Java Heap）是Java虚拟机所管理的内存中最大的一块。Java堆是被所有线程共享的一块内存区域。在此区域的唯一目的就是存放对象实例，几乎所有的对象实例都是在这里分配内存，但是这个对象的引用却是在栈（Stack）中分配。因此，执行String s = new String("s")时，需要从两个地方分配内存：在堆中为String对象分配内存，在栈中为引用（这个堆对象的内存地址，即指针）分配内存。
+
 相关启动参数
 
 * -Xms 设置堆内存初始化大小，默认是物理内存的1/64但是小于1G
@@ -51,3 +53,7 @@ JVM对栈的操作有两种：以帧为单位的压栈和出栈操作。
 
 ### 堆-老年代（Old Generation）
 当Old区控件不够时，JVM会在Old区进行major collection，完成垃圾收集后，若Survivor及 Old区任然无法存放从Eden复制过来的部分对象，导致JVM无法在Eden区为新对象创建内存区域，则出现“Out of memory错误”
+
+
+### 参考
+- [java内存分配和String类型的深度解析](http://my.oschina.net/xiaohui249/blog/170013)
