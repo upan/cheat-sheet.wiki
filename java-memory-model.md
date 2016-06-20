@@ -1,5 +1,6 @@
 ## Java 内存模型
 根据存储数据的不同，java内存通常被划分为5个区域：
+
 1. 程序计数器（Program Count Regster）
 2. 本地方法栈（NativStack）
 3. 方法区（Method Area）
