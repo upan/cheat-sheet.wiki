@@ -32,77 +32,52 @@ JConsole是jdk1.5以后加入的图形化监控工具，由于通常的Linux服�
 - VisualVM
 VisualVM是jdk1.6加入的图形化监控工具，能够实时动态的监控java应用程序的CPU占用、内存使用、线程运行情况等。具体使用请参考：使用visualvm监控远程JVM。
 
-        （2）Linux系统自带监控工具：top、dstat等，这些工具简便好用，实为监控调优之必备良工。
+（2）Linux系统自带监控工具：top、dstat等，这些工具简便好用，实为监控调优之必备良工。
 
-        （3）商业付费软件：JProfiler。该工具的使用就不赘述了，请参考：JProfiler学习笔记。
+（3）商业付费软件：JProfiler。该工具的使用就不赘述了，请参考：JProfiler学习笔记。
 
-    2、JVM监控内容
+2、JVM监控内容
 
         工具选定之后，就要确定监控对象。我们知道，性能无非就是这几种：CPU、内存、磁盘IO、网络。如果程序性能异常，监控这几个参数一般都可以发现问题。
 
-CPU
+- CPU
+CPU的监控可以采用top、dstat、jconsole或visualvm等工具。
 
-CPU的监控可以采用top、dstat、jconsole或visualvm等工具。下面使用dstat工具监控：
-
-
-
-图5 dstat监控部分信息
-
-上图第一部分total-cpu-usage是cpu的使用信息。usr表示用户程序占用cpu比例，sys表示系统用户占用cpu比例，idl表示cpu空闲比例。
-
-内存
-
+- 内存
 内存除了观察使用率之外，还要关注GC情况。这些信息可以使用jmap和jstat两个命令获得。如果发现内存使用量不断增加，而且gc频率很高，这时需要谨慎查找程序中的内存增长点，可能存在内存泄露问题，可以采用visualvm工具辅助查找无法回收的对象。
 
-磁盘IO
-
+- 磁盘IO
 磁盘使用情况可以使用dstat命令获得。
 
-网络
-
+- 网络
 网络使用情况可以使用dstat命令获得。
 
 二、JVM的优化
 
-    1、内存分配（可以通过JVM参数：-Xms 和 -Xmx 指定）
-
+- 1、内存分配（可以通过JVM参数：-Xms 和 -Xmx 指定）
  新生代：包含Eden区和Survivor区，空间大小可以通过JVM参数：-Xmn或者-XX:NewRatio指定。
-
 Eden：新创建的对象向Eden区申请内存空间
-
 Survivor：一个起缓冲作用的内存区域，包含两块同样大小的内存空间，两块空间交替使用，完成新生代对象到老生代的转移。两块空间分别为：from space 和 to space。Survivor的空间大小可以通过JVM参数：SurvivorRatio指定。
-
 from space
-
 to space
 
 老生代：新生代中的对象经过了指定的回收次数，仍无法被gc回收释放其内存，则被转移到老生代。空间大小 = 堆大小 - 新生代大小。-XX:MaxTenuringThreshold可以指定对象回收次数，如果设置为0的话,则年轻代对象不经过Survivor区,直接进入年老代。
 
 持久代：应用程序初始化时加载类信息，方法名，常量等数据到持久代，空间大小可以通过JVM参数：-XX:PermSize指定，-XX:MaxPermSize指定该空间的最大值。
 
-    2、垃圾回收机制
+- 2、垃圾回收机制
+JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采用分代管理，不同的内存区采用不同的回收机制。根据垃圾回收运行方式分为三类：串行GC、并行GC和并发GC。
 
-        JVM内存采用分代形式管理，则相应的内存垃圾回收机制也采用分代管理，不同的内存区采用不同的回收机制。根据垃圾回收运行方式分为三类：串行GC、并行GC和并发GC。
+  - 新生代
+    - Serial：串行，单线程回收垃圾
+    - Parallel Scavenge：并行回收，多线程回收垃圾
+    -ParNew：并行，与年老代的CMS配合使用
 
+  -老生代
+    - Serial MSC：串行
+    - Parallel MSC：并行
 
-
-
-
-新生代
-
-Serial：串行，单线程回收垃圾
-
-Parallel Scavenge：并行回收，多线程回收垃圾
-
-ParNew：并行，与年老代的CMS配合使用
-
-老生代
-
-Serial MSC：串行
-
-Parallel MSC：并行
-
-CMS：并发
+-CMS：并发
 
     垃圾回收机制的指定方式：
 
