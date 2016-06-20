@@ -1,10 +1,10 @@
 ## Java 内存模型
 根据存储数据的不同，java内存通常被划分为5个区域：
-* 程序计数器（Program Count Regster）
-* 本地方法栈（NativStack）
-* 方法区（Method Area）
-* 栈 （Stack）
-* 堆 （Heap）
+1. 程序计数器（Program Count Regster）
+2. 本地方法栈（NativStack）
+3. 方法区（Method Area）
+4. 栈 （Stack）
+5. 堆 （Heap）
 
 ### 程序计数器（Program Count Regster） 
 又叫程序寄存器。JVM支持多个线程同时运行，当每一个新线程被创建时，它都将得到它自己的PC寄存器（程序计数器）。如果现正正在执行的是一个Java方法（非native），那么PC寄存器的值总是指向吓一跳将被执行的指令，如果方法是native的吗，程序计数器的值不会被定义。JVM 的程序计数器的宽度足够保证可以持有一个返回地址或者native的指针。
