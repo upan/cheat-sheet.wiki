@@ -2,7 +2,7 @@ Java Project
 ### JDK
 * JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
-* [Java 集合 UML图](http://static.karambelkar.info/static/java_collections/)
+* [Java 集合 UML图](http://www.karambelkar.info/2012/06/java-1.7-collections---uml-class-diagrams/)
 ~~~
 注：
    作者绘制的Java Collection APIs ( List, Set, Queue, & Map)类图。点击类图可以查看大图。
