@@ -13,3 +13,6 @@ Java8
 
 ### 其他
 * [Java 8新的时间日期库的20个使用示例](http://ifeve.com/20-examples-of-date-and-time-api-from-java8/)
+
+### 
+.* [函数式接口](https://github.com/upan/cheat-sheet/wiki/functional-interface)
