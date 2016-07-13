@@ -7,6 +7,7 @@ WebSite
 * [IBM developerWorks Java 文档库](http://www.ibm.com/developerworks/cn/views/java/libraryview.jsp)
 * [ImportNew](http://www.importnew.com/)
 * [并发编程网](http://ifeve.com/)
+* [InfoQ 中文网](http://www.infoq.com/cn)
 
 ### 团队博客
 * [美团技术博客](http://tech.meituan.com/)
