@@ -71,7 +71,7 @@ public interface Supplier<T> {
 ```
 
 ### Consumer<T> 处理一个T类型的值
-```
+``` java
 @FunctionalInterface
 public interface Consumer<T> {
     void accept(T t);
@@ -82,7 +82,7 @@ public interface Consumer<T> {
 }
 ```
 ### BiConsumer<T, U> 处理T类型和U类型
-```
+``` java
 @FunctionalInterface
 public interface BiConsumer<T, U> {
     void accept(T t, U u);
@@ -97,7 +97,7 @@ public interface BiConsumer<T, U> {
 ```
 
 ### Function<T, R> 接收一个参数为T 的函数，返回类型为R
-```
+```java
 @FunctionalInterface
 public interface Function<T, R> {
     R apply(T t);
@@ -122,7 +122,7 @@ public interface Function<T, R> {
 ```
 
 ###  BiFunction<T, U, R> 接受两个参数，返回 R类型
-```
+```java
 @FunctionalInterface
 public interface BiFunction<T, U, R> {
 
@@ -142,7 +142,7 @@ public interface BiFunction<T, U, R> {
 ```
 
 ### UnaryOperator<T> 
-```
+```java
 @FunctionalInterface
 public interface UnaryOperator<T> extends Function<T, T> {
     /**
@@ -155,7 +155,7 @@ public interface UnaryOperator<T> extends Function<T, T> {
 ```
 
 ### BinaryOperator<T>
-```
+```java
 @FunctionalInterface
 public interface BinaryOperator<T> extends BiFunction<T,T,T> {
     /**
@@ -177,7 +177,7 @@ public interface BinaryOperator<T> extends BiFunction<T,T,T> {
 ```
 
 ### Predicate<T> 谓词
-```
+```java
 @FunctionalInterface
 public interface Predicate<T> {
 
@@ -221,7 +221,7 @@ public interface Predicate<T> {
 ```
 
 ### BiPredicate<T, U>
-```
+```java
 @FunctionalInterface
 public interface BiPredicate<T, U> {
 
@@ -254,3 +254,9 @@ public interface BiPredicate<T, U> {
     }
 }
 ```
+
+
+
+
+
+
