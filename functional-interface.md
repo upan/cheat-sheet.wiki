@@ -50,7 +50,7 @@ UnaryOperator
 ```
 
 ### Runnable  执行一个没有参数和返回值的操作
-```
+``` java
 @FunctionalInterface
 public interface Runnable {
     public abstract void run();
@@ -58,7 +58,7 @@ public interface Runnable {
 ```
 
 ### Supplier<T> 提供一个 T 类型的值
-```
+``` java
 @FunctionalInterface
 public interface Supplier<T> {
     /**
