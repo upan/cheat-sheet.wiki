@@ -425,6 +425,7 @@
 原文链接： [github akullpp](https://github.com/akullpp/awesome-java)    
 
 翻译： [ ImportNew.com ](http://www.importnew.com) - [唐尤华](http://www.importnew.com/author/tangyouhua)
+该译文现在已经托管到Github [awesome-java-cn](https://github.com/jobbole/awesome-java-cn)
 
 译文链接： [http://www.importnew.com/14429.html](http://www.importnew.com/14429.html)
 
