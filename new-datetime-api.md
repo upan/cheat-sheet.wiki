@@ -1,8 +1,7 @@
 ## 新的日期和时间API
 
 ### 概述
-源码位置：rt.jar 下面 java.time 包
-常用类：
+源码位置：rt.jar 下面 java.time 包，常用类：
 - Clock
 - DateTimeException
 - DayOfWeek
@@ -47,4 +46,22 @@
 ### 格式化和解析
 
 ### 与遗留代码互操作
+作为一个全新的API，Java 日期和时间API不得不和已有的类之间互操作
 
+- java.util.Date
+- java.util.GregorianCalendar
+- java.sql.Date/Time/TimeStamp
+
+Instant 类类似与 java.util.Date 类， ZonedDateTime 类类似于java.util.GregorianCalendar.
+
+|    新类   |遗留类  | TO遗留类 | From遗留类 | 
+| -------- | -----: |  :----:  | :----: | 
+| Instant| java.util.Date | Date.from(instant) |date.toInstant |
+| ZonedDateTime | java.util.GregorianCalendar | GregorianCalendar.from(zonedDateTime ) |cal.toZonedDateTime  |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
+| Instant| java.util.Date |  | |
