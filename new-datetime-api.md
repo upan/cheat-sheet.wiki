@@ -54,11 +54,11 @@
 
 Instant 类类似与 java.util.Date 类， ZonedDateTime 类类似于java.util.GregorianCalendar.
 
-|    新类   |遗留类  | TO遗留类 | From遗留类 | 
-| -------- | -----: |  :----:  | :----: | 
+|    新类   | 遗留类  | TO遗留类 | From遗留类 | 
+| -------- | :-----: |  :----:  | :----: | 
 | Instant| java.util.Date | Date.from(instant) |date.toInstant |
 | ZonedDateTime | java.util.GregorianCalendar | GregorianCalendar.from(zonedDateTime ) |cal.toZonedDateTime  |
-| Instant| java.util.Date |  | |
+| Instant| java.sql.TimeStamp |TimeStamp.from(instant)  | timeStamp.toInstant|
 | Instant| java.util.Date |  | |
 | Instant| java.util.Date |  | |
 | Instant| java.util.Date |  | |
