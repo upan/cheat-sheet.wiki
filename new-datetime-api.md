@@ -45,12 +45,15 @@
 
 ### 格式化和解析
 
+[http://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html](http://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html)
+
 DateTimeFormatter 类提供了三种格式化方法来打印日期/时间
 - 预定义的标准格式
 - 语言环境相关的格式
 - 自定义的格式
 
 formatter=DateTimeFormatter.ofPattern("yyyy-MM-dd")
+
 ### 与遗留代码互操作
 作为一个全新的API，Java 日期和时间API不得不和已有的类之间互操作
 
