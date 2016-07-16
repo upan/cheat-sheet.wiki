@@ -65,9 +65,14 @@ Instant 类类似与 java.util.Date 类， ZonedDateTime 类类似于java.util.G
 | Instant| java.util.Date | Date.from(instant) |date.toInstant |
 | ZonedDateTime | java.util.GregorianCalendar | GregorianCalendar.from(zonedDateTime ) |cal.toZonedDateTime  |
 | Instant| java.sql.TimeStamp |TimeStamp.from(instant)  | timeStamp.toInstant|
-| Instant| java.util.Date |  | |
-| Instant| java.util.Date |  | |
-| Instant| java.util.Date |  | |
-| Instant| java.util.Date |  | |
-| Instant| java.util.Date |  | |
-| Instant| java.util.Date |  | |
+| LocalDateTime| java.sql.TimeStamp |TimeStamp.valueOf(loocalDateTime)  | timeStamp.toLocalDateTime()|
+| LocalDate| java.sql.Time |Date.valueOf(localDate)  |date.toLocalDate() |
+| LocalTime| java.sql.Time |Time.valueOf(localDate)  |time.toLocalDate() |
+| DateTimeFormatter| java.text.DateFormat | formatter.toFormat() | 无|
+| java.util.TimeZone| ZoneId | TimeZone.getTimeZone(id) |timeZone.toZoneId() |
+| java.nio.file.attribute.FileTime| Instant | FileTime.from(instant) | fileTime.toInstant|
+
+
+
+
+
