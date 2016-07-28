@@ -14,8 +14,9 @@ Java Project
 - [Java8](https://github.com/upan/mylink/wiki/Java8)
 
 ### Java Web
-- [Servlet](http://www.oracle.com/technetwork/java/index-jsp-135475.html)
-- [Servlet 专题]()
+- [Servlet](https://java.net/projects/servlet-spec/)
+- [Servlet 4](https://jcp.org/en/jsr/detail?id=369)
+- [Servlet 3](https://jcp.org/en/jsr/detail?id=315)
 
 ### Web框架
 - Spring MVC
