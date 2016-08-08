@@ -3,7 +3,8 @@ Jave Log 相关
 ### 常用框架
 目前常用的是Log4J和SLF4J
 
-### Maven引用方式
+### 一、 入门
+#### Maven引用方式
 ```
 <dependency>
     <groupId>log4j</groupId>
@@ -22,7 +23,7 @@ Jave Log 相关
     <version>${slf4j.version}</version>
 </dependency>
 ```
-### 配置说明
+#### 配置说明
 src同级创建并设置log4j.properties
 ```
 ### 设置###
@@ -50,7 +51,8 @@ log4j.appender.E.Threshold = ERROR
 log4j.appender.E.layout = org.apache.log4j.PatternLayout
 log4j.appender.E.layout.ConversionPattern = %-d{yyyy-MM-dd HH:mm:ss}  [ %t:%r ] - [ %p ]  %m%n
 ```
-### 在代码中使用
+
+#### 在代码中使用
 ```java
 package com.mucfc;
 import org.apache.log4j.Logger;
@@ -77,3 +79,17 @@ public class Test {
 
 }
 ```
+
+### 二、Log4j基本使用方法
+
+Log4j由三个重要的组件构成：
+- 日志信息的优先级，
+- 日志信息的输出目的地，
+- 日志信息的输出格式。
+
+日志信息的优先级从高到低有ERROR、WARN、 INFO、DEBUG，分别用来指定这条日志信息的重要程度；日志信息的输出目的地指定了日志将打印到控制台还是文件中；而输出格式则控制了日志信息的显 示内容。
+
+
+
+### 参考
+- [最详细的log4j使用教程](http://www.codeceo.com/article/log4j-usage.html)
