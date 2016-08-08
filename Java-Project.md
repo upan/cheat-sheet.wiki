@@ -58,6 +58,7 @@ Java Project
 ### 日志
 * [Apache Log4j 2](http://logging.apache.org/log4j/)：对之前版本进行了完全重写。现在的版本具备一个强大的插件和配置架构。
 * [SLF4J](http://www.slf4j.org/)：日志抽象层，需要与某个具体日志框架配合使用。
+* [Java 日志框架整理](https://github.com/upan/cheat-sheet/wiki/Log)
 
 ### 爬虫
 * [Nutch](http://nutch.apache.org/)是一个开源Java 实现的搜索引擎。它提供了我们运行自己的搜索引擎所需的全部工具。可用于生产环境的高度可扩展、可伸缩的网络爬虫。
