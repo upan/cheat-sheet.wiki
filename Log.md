@@ -51,7 +51,7 @@ log4j.appender.E.layout = org.apache.log4j.PatternLayout
 log4j.appender.E.layout.ConversionPattern = %-d{yyyy-MM-dd HH:mm:ss}  [ %t:%r ] - [ %p ]  %m%n
 ```
 ### 在代码中使用
-```
+```java
 package com.mucfc;
 import org.apache.log4j.Logger;
 /**
