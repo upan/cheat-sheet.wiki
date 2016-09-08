@@ -61,6 +61,6 @@ Welcome to the mylink wiki!
     - Google guava [source](https://github.com/google/guava)
     - Apache HttpComponents Client 
       [source](https://github.com/apache/httpclient) 
-      [site](http://hc.apache.org/httpclient-3.x/)
+      [site](http://hc.apache.org/),强大的Http请求组件
     - Dozer
 - 
