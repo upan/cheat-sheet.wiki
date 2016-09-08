@@ -11,16 +11,21 @@ Welcome to the mylink wiki!
 - [Shell](https://github.com/upan/cheat-sheet/wiki/Linux-Shell)
 
 ### 工具
-- [Git](https://github.com/upan/cheat-sheet/wiki/Git)
+- [Git](https://github.com/upan/cheat-sheet/wiki/Git) 
+    - [git-scm.com](https://git-scm.com/)
+    - [Pro Git v2](https://git-scm.com/book/zh/v2)
 - [Maven](https://github.com/upan/cheat-sheet/wiki/maven)
+    - [Apache Maven](http://maven.apache.org/)
 
 ### 中间件
 - 缓存中间件
     - Redis
     - EhCache
 - 消息队列
-    - Kafka [source](https://github.com/apache/kafka)
-    - Jafka
+    - Kafka [code](https://github.com/apache/kafka)
+    - Jafka [code](https://github.com/adyliu/jafka),一个快速的分布式消息系统
+    - RabbitMQ [site](http://www.rabbitmq.com/)
+    - Apache ActiveMQ
 - 服务治理 
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
     - DubboX [code](https://github.com/dangdangdotcom/dubbox)，当当在dubbo基础上提供的增强版本
@@ -35,20 +40,25 @@ Welcome to the mylink wiki!
 - 异步通讯
     - Netty 
 - 序列化
-    - FastJson
+    - FastJson [code](https://github.com/alibaba/fastjson)
     - Jackson
     - Xstream
     - protobuf
+    - thrift
 - 持久层
     - MyBatis
 - 数据库连接池
-    - Druid
+    - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
     - c3p0
+- 模版引擎
+    - FreeMarker
 - 日志
     - SLF4J
     - Apache Log4j
-    - Apache Log4j 2 [source](https://github.com/apache/logging-log4j2)
+    - Apache Log4j 2 [source](https://github.com/apache/logging-log4j2)，升级版本
 - 工具类
     - Apache Commons
     - Google guava [source](https://github.com/google/guava)
     - Apache HttpComponents Client [source](https://github.com/apache/httpclient)
+    - Dozer
+- 
