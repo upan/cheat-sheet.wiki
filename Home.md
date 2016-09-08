@@ -59,6 +59,8 @@ Welcome to the mylink wiki!
 - 工具类
     - Apache Commons
     - Google guava [source](https://github.com/google/guava)
-    - Apache HttpComponents Client [source](https://github.com/apache/httpclient)
+    - Apache HttpComponents Client 
+      [source](https://github.com/apache/httpclient) 
+      [site](http://hc.apache.org/httpclient-3.x/)
     - Dozer
 - 
