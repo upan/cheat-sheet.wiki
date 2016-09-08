@@ -23,7 +23,8 @@ Welcome to the mylink wiki!
     - EhCache
 - 消息队列
     - Kafka [code](https://github.com/apache/kafka)
-    - Jafka [code](https://github.com/adyliu/jafka),一个快速的分布式消息系统
+    - Jafka [code](https://github.com/adyliu/jafka),一个快速的分布式消息系统，Kafka的Java版本
+    - MetaQ [code](https://github.com/walletma/metaq) 淘宝开源的类Kafka项目
     - RabbitMQ [site](http://www.rabbitmq.com/)
     - Apache ActiveMQ
 - 服务治理 
