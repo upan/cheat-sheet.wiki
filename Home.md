@@ -31,23 +31,30 @@ Welcome to the mylink wiki!
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
     - DubboX [code](https://github.com/dangdangdotcom/dubbox)，当当在dubbo基础上提供的增强版本
     - Motan [code](https://github.com/weibocom/motan) 新浪微博的分布式服务框架
+    - Finagle [site](http://twitter.github.io/finagle/) [code](https://github.com/twitter/finagle)，
+                    是Twitter基于Netty开发的支持容错的、协议无关的RPC框架
+    - Hystrix [code](https://github.com/Netflix/Hystrix),
+                       是Netflix 公司开发用来处理依赖隔离的框架,同时也是可以帮我们做依赖服务的治理和监控.  
+                       [介绍](http://hot66hot.iteye.com/blog/2155036)
 - 服务发现
     - Zookeeper [source](https://github.com/apache/zookeeper)
-    - Consul [source](https://github.com/hashicorp/consul)
+    - Consul [source](https://github.com/hashicorp/consul)，Motan在使用
 - 配置管理 zk,console
 - 计划任务
     - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
     - Elastic-Job [code](https://github.com/dangdangdotcom/elastic-job),是一个分布式调度解决方案
 - 异步通讯
-    - Netty 
+    - Netty [site](http://netty.io/) [code](https://github.com/netty/netty),
+            [User guide for 4.x](http://netty.io/wiki/user-guide-for-4.x.html)
+            Netty提供异步的、事件驱动的网络应用程序框架和工具，用以快速开发高性能、高可靠性的网络服务器和客户端程序。
 - 序列化
     - FastJson [code](https://github.com/alibaba/fastjson)
-    - Jackson
+    - Jackson [site](https://github.com/FasterXML/jackson),文档值得一读
     - Xstream
     - protobuf
     - thrift
 - 持久层
-    - MyBatis
+    - MyBatis [code](https://github.com/mybatis/mybatis-3) [Mybatis-3 文档](http://www.mybatis.org/mybatis-3/)
     - Cobar [code](https://github.com/alibaba/cobar),阿里基于MySQL的分布式数据库服务中间件
     - Mycat [site](http://www.mycat.org.cn/),分布式数据库中间件,基于Cobar 
     - TDDL（Taobao Distributed Data Layer) [code](https://github.com/alibaba/tb_tddl),
@@ -55,6 +62,11 @@ Welcome to the mylink wiki!
 - 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
     - C3P0 ,是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
+
+- Web Framwork
+    - Spring MVC
+    - Jersey [https://jersey.java.net/](https://jersey.java.net/)
+
 - 模版引擎
     - FreeMarker
 - 日志
@@ -68,4 +80,7 @@ Welcome to the mylink wiki!
       [source](https://github.com/apache/httpclient) 
       [site](http://hc.apache.org/),强大的Http请求组件
     - Dozer
-- 其他
+
+- 文件系统
+    - TFS
+
