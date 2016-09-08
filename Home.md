@@ -48,9 +48,13 @@ Welcome to the mylink wiki!
     - thrift
 - 持久层
     - MyBatis
+    - Cobar [code](https://github.com/alibaba/cobar),阿里基于MySQL的分布式数据库服务中间件
+    - Mycat [site](http://www.mycat.org.cn/),分布式数据库中间件,基于Cobar 
+    - TDDL（Taobao Distributed Data Layer) [code](https://github.com/alibaba/tb_tddl),
+主要解决了分库分表对应用的透明化以及异构数据库之间的数据复制，它是一个基于集中式配置的jdbc datasource实现，具有主备，读写分离，动态数据库配置等功能。
 - 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
-    - c3p0
+    - C3P0 ,是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
 - 模版引擎
     - FreeMarker
 - 日志
@@ -59,9 +63,9 @@ Welcome to the mylink wiki!
     - Apache Log4j 2 [source](https://github.com/apache/logging-log4j2)，升级版本
 - 工具类
     - Apache Commons
-    - Google guava [source](https://github.com/google/guava)
+    - Google guava [source](https://github.com/google/guava)，该项目是 Google 的一个开源项目，包含许多 Google 核心的 Java 常用库
     - Apache HttpComponents Client 
       [source](https://github.com/apache/httpclient) 
       [site](http://hc.apache.org/),强大的Http请求组件
     - Dozer
-- 
+- 其他
