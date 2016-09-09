@@ -3,30 +3,34 @@ Welcome to the mylink wiki!
 
 [Github资源汇集](http://www.cnblogs.com/onewarden/p/4254096.html)
 
-### 语言
+## 语言
 - [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project)
 - [C#](https://github.com/upan/cheat-sheet/wiki/.Net-Project)
 - [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
 - [JavaScript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
 - [Shell](https://github.com/upan/cheat-sheet/wiki/Linux-Shell)
 
-### 工具
+## 工具
+
 - [Git](https://github.com/upan/cheat-sheet/wiki/Git) 
     - [git-scm.com](https://git-scm.com/)
     - [Pro Git v2](https://git-scm.com/book/zh/v2)
 - [Maven](https://github.com/upan/cheat-sheet/wiki/maven)
     - [Apache Maven](http://maven.apache.org/)
 
-### 中间件
+## 中间件
+
 - 缓存中间件
-    - Redis
-    - EhCache
+    - [Redis](http://redis.io/),Java客户端[jedis](https://github.com/xetorthio/jedis)
+    - [Caffeine](https://github.com/ben-manes/caffeine) - A high performance caching library for Java 8
+    - [EhCache](http://www.ehcache.org/) - Distributed general purpose cache.
 - 消息队列
     - Kafka [code](https://github.com/apache/kafka)
     - Jafka [code](https://github.com/adyliu/jafka),一个快速的分布式消息系统，Kafka的Java版本
     - MetaQ [code](https://github.com/walletma/metaq) 淘宝开源的类Kafka项目
     - RabbitMQ [site](http://www.rabbitmq.com/)
-    - Apache ActiveMQ
+    - Apache ActiveMQ - 实现JMS规范的消息队列 
+    - [RocketMQ](https://github.com/alibaba/RocketMQ) - 阿里开源分布式消息队列
 - 服务治理 
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
     - DubboX [code](https://github.com/dangdangdotcom/dubbox)，当当在dubbo基础上提供的增强版本
@@ -79,7 +83,9 @@ Welcome to the mylink wiki!
     - Apache HttpComponents Client 
       [source](https://github.com/apache/httpclient) 
       [site](http://hc.apache.org/),强大的Http请求组件
-    - Dozer
+    - Dozer 对象映射利器
+    - [Apache POI](http://poi.apache.org/) - Office文件解析利器 
+               Supports OOXML (XLSX, DOCX, PPTX) as well as OLE2 (XLS, DOC or PPT)
 
 - 文件系统
     - TFS
