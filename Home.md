@@ -4,7 +4,8 @@ Welcome to the mylink wiki!
 [Github资源汇集](http://www.cnblogs.com/onewarden/p/4254096.html)
 
 ## 语言
-- [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project)
+- [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project) ,
+   [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
 - [C#](https://github.com/upan/cheat-sheet/wiki/.Net-Project)
 - [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
 - [JavaScript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
@@ -21,7 +22,9 @@ Welcome to the mylink wiki!
 ## 中间件
 
 - 缓存中间件
-    - [Redis](http://redis.io/),Java客户端[jedis](https://github.com/xetorthio/jedis)
+    - [Redis](http://redis.io/),
+       [Commands](http://redis.io/commands),[Documentation](http://redis.io/documentation)
+       Java客户端[jedis](https://github.com/xetorthio/jedis)
     - [Caffeine](https://github.com/ben-manes/caffeine) - A high performance caching library for Java 8
     - [EhCache](http://www.ehcache.org/) - Distributed general purpose cache.
 - 消息队列
