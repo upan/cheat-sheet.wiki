@@ -1,5 +1,6 @@
-## 概述
-[log4j 1.2 官方文档地址](http://logging.apache.org/log4j/1.2/)
+## 一、概述
+
+[log4j 1.2 官方文档地址](http://logging.apache.org/log4j/1.2/)，当前版本为1.2.17，为1.x版本的最终版本，以后要使用[log4j2.x](http://logging.apache.org/log4j/2.x/)版本。但是本文是基于1.x版本的说明。
 
 ## 配置文件基本格式
 ```
