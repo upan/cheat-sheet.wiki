@@ -1,3 +1,6 @@
+## 概述
+[log4j 1.2 官方文档地址](http://logging.apache.org/log4j/1.2/)
+
 ## 配置文件基本格式
 ```
 #配置根Logger
@@ -16,22 +19,12 @@ log4j.appender.appenderName.layout = fully.qualified.name.of.layout.class
 　　log4j.appender.appenderName.layout.optionN  =  valueN 
 ```
 
-### 其中 [level] 是日志输出级别，共有5级：
+### 其中 [level] 是日志输出级别 [官方说明](http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/Level.html)，共有9个等级：
 
-
-|编号|说明|等级|
-|—|—|—|
-|1|FATAL|0|
-|2|ERROR|0|
-|3|WARN|4|
-|2|INFO|6|
-|3|DEBUG|7|
-
-
-* FATAL       0  
+* FATAL      0  
 * ERROR      3  
 * WARN       4  
-* INFO         6  
+* INFO       6  
 * DEBUG      7 
 
 ### Appender 为日志输出目的地，Log4j提供的appender有以下几种：
@@ -73,7 +66,7 @@ org.apache.log4j.TTCCLayout（包含日志产生的时间、线程、类别等�
 当调试系统时，我们往往注意的只是异常级别的日志输出，但是通常所有级别的输出都是放在一个文件里的，如果日志输出的级别是BUG！？那就慢慢去找吧。
 这时我们也许会想要是能把异常信息单独输出到一个文件里该多好啊。当然可以，Log4j已经提供了这样的功能，我们只需要在配置中修改Appender的Threshold 就能实现,比如下面的例子：
 
-## Log4j的一些常用配置
+## Log4j的一些常用配置示例
 
 ```
 log4j.rootLogger=info,console,mail,database,file
@@ -120,3 +113,7 @@ log4j.appender.file.layout.ConversionPattern=%d - %c -%-4r [%t] %-5p %c %x - %m%
 #设置特定名称下的日志级别，覆盖root的设置
 log4j.logger.com.holic.log4j=debug
 ```
+
+
+### 配合SLF4J使用
+### 性能优化
