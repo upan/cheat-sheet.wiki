@@ -17,6 +17,17 @@ log4j.appender.appenderName.layout = fully.qualified.name.of.layout.class
 ```
 
 ### 其中 [level] 是日志输出级别，共有5级：
+
+
+|编号|说明|等级|
+|—|—|—|
+|1|FATAL|0|
+|2|ERROR|0|
+|3|WARN|4|
+|2|INFO|6|
+|3|DEBUG|7|
+
+
 * FATAL       0  
 * ERROR      3  
 * WARN       4  
