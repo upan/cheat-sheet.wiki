@@ -98,7 +98,7 @@ Layout：日志输出格式，Log4j提供的layout有以下几种：
 - org.apache.log4j.SimpleLayout（包含日志信息的级别和信息字符串），
 - org.apache.log4j.TTCCLayout（包含日志产生的时间、线程、类别等等信息）
 
-### 格式化符号说明：
+### 4、格式化符号说明：
 
 - %p：输出日志信息的优先级，即DEBUG，INFO，WARN，ERROR，FATAL。
 - %d：输出日志时间点的日期或时间，默认格式为ISO8601，也可以在其后指定格式，如：%d{yyyy/MM/dd HH:mm:ss,SSS}。
