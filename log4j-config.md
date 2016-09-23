@@ -31,11 +31,10 @@ log4j.appender.appenderName.layout = fully.qualified.name.of.layout.class
 ### 1、配置根Logger：
 
 log4j.rootLogger = [level] , appenderName1, appenderName2, …    
-**log4j.additivity.org.apache=false** ：表示Logger不会在父Logger的appender里输出，默认为true。    
+**log4j.additivity.org.apache=false** ：表示Logger不会在父Logger的appender里输出,防止重复输出，默认为**true**。    
 level ：设定日志记录的最低级别，可设的值有OFF、FATAL、ERROR、WARN、INFO、DEBUG、ALL或者自定义的级别，Log4j建议只使用中间四个级别。通过在这里设定级别，您可以控制应用程序中相应级别的日志信息的开关，比如在这里设定了INFO级别，则应用程序中所有DEBUG级别的日志信息将不会被打印出来。    
-其中 [level] 是日志输出级别 [官方说明](http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/Level.html)，共有9个等级，常用的有5个等级，越往后越详细：
+其中 [level] 是日志输出级别 [官方说明](http://logging.apache.org/log4j/1.2/apidocs/org/apache/log4j/Level.html)，共有9个等级，常用的有4个等级，越往后越详细：
 
-* FATAL      0  
 * ERROR      3  
 * WARN       4  
 * INFO       6  
@@ -47,7 +46,7 @@ appenderName：就是指定日志信息要输出到哪里。可以同时指定�
 ### 2、配置日志信息输出目的地（appender）：
 
 log4j.appender.appenderName = className    
-appenderName：自定义appderName，在log4j.rootLogger设置中使用；    
+appenderName：*自定义appderName*，在log4j.rootLogger设置中使用；    
 
 className：取值自
 
