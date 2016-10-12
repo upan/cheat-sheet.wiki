@@ -85,7 +85,8 @@ Welcome to the mylink wiki!
     - Google guava [source](https://github.com/google/guava)，该项目是 Google 的一个开源项目，包含许多 Google 核心的 Java 常用库
     - Apache HttpComponents Client 
       [source](https://github.com/apache/httpclient) 
-      [site](http://hc.apache.org/),强大的Http请求组件
+      [site](http://hc.apache.org/),强大的Http请求组件，
+      [v4.5.2文档](http://hc.apache.org/httpcomponents-client-ga/tutorial/html/)
     - Dozer 对象映射利器
     - [Apache POI](http://poi.apache.org/) - Office文件解析利器 
                Supports OOXML (XLSX, DOCX, PPTX) as well as OLE2 (XLS, DOC or PPT)
