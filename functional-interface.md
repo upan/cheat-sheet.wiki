@@ -57,7 +57,7 @@ public interface Runnable {
 }
 ```
 
-### Supplier<T> 提供一个 T 类型的值
+### Supplier<T> 提供一个 T 类型的值 (供应商)
 ``` java
 @FunctionalInterface
 public interface Supplier<T> {
@@ -70,7 +70,7 @@ public interface Supplier<T> {
 }
 ```
 
-### Consumer<T> 处理一个T类型的值
+### Consumer<T> 处理一个T类型的值 （消费者）
 ``` java
 @FunctionalInterface
 public interface Consumer<T> {
