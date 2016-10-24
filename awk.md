@@ -250,6 +250,11 @@ awk -F ':' 'BEGIN {count=0;} {name[count] = $1;count++;}; END{for (i = 0; i < NR
 
 awk编程的内容极多，这里只罗列简单常用的用法，更多请参考 http://www.gnu.org/software/gawk/manual/gawk.html
 
+## 实战
+### 统计某列数字的平均数
+```
+mpstat -P ALL 1 10 | grep all | awk '{print $11}' | awk 'BEGIN{sum=0;num=0}{sum+=$1;num+=1}END{printf "%.2f\n",sum/num}'
+```
 
 ### 资源
 - [linux awk命令详解](http://www.cnblogs.com/ggjucheng/archive/2013/01/13/2858470.html)
