@@ -61,7 +61,14 @@ Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 serv
     - dispatcher
 - listener
 - servlet
+  - servlet-name
+  - servlet-class
+  - jsp-file
+  - init-param
+  - load-on-startup
 - servlet-mapping
+  - servlet-name
+  - url-pattern
 - session-config
 - mime-mapping
 - welcome-file-list
