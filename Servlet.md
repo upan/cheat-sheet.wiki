@@ -1,10 +1,17 @@
 
-### 官方文档
+## 官方文档
 - [Servlet](https://java.net/projects/servlet-spec/)
 - [Servlet 4](https://jcp.org/en/jsr/detail?id=369)
 - [Servlet 3](https://jcp.org/en/jsr/detail?id=315)
 
-### 项目使用   
+## Servlet 规范&文档
+JavaEE 当前版本是7，正在进行8版本的开发。Servlet 是Java EE下的框架，不再JavaSE中。 
+
+- [Java EE 7 API文档](https://docs.oracle.com/javaee/7/api/toc.htm)
+- [JSR 366: Java Platform, Enterprise Edition 8 (Java EE 8) Specification](https://jcp.org/en/jsr/detail?id=366)
+
+## 项目使用   
+
 目前项目中使用的是3.1.0版本
 ```
 <dependency>
@@ -13,13 +20,56 @@
     <version>3.1.0</version>
 </dependency>
 ```
-### 版本变更历史
 
-### Servlet 规范
+## 重要概念和类
+核心概念
+* Servlet 
+* Filter 
 
-### Servlet 配置文件
+常用类：
+* HttpServlet
+* ServetConfig
+* ServletContext
+* Filter
+* FilterConfig
+* FilterChain
+* RequestDispatcher
+* HttpServletRequest
+* HttpServletResponse
+* HttpSession
+* 一些 Listenser 类
 
-
+## Servlet 配置文件
+Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 servlet 都必须在 web.xml 中定义并进行 URL 映射配置，配置示例
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE web-app PUBLIC "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN" 
+                         "http://java.sun.com/dtd/web-app_2_3.dtd">
+<web-app>
+ 
+    <filter>
+        <filter-name>helloFilter</filter-name>
+        <filter-class>demo.HelloFilter</filter-class>
+    </filter>
+ 
+    <filter-mapping>
+        <filter-name>helloFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+     
+    <servlet>
+        <servlet-name>hello_world</servlet-name>
+        <servlet-class>demo.HelloServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+ 
+    <servlet-mapping>
+        <servlet-name>hello_world</servlet-name>
+        <url-pattern>/hello</url-pattern>
+    </servlet-mapping>
+ 
+</web-app>
+```
 
 
 
@@ -29,3 +79,4 @@
 - [Servlet 3.0 介绍](http://www.oschina.net/question/12_8793)
 - [Servlet 4.0 草案](http://www.oschina.net/news/54158/servlet_4_0)
 - [Servlet的历史与规范](http://blog.csdn.net/u010297957/article/details/51498018)
+- [红薯:初学 Java Web 开发，请远离各种框架，从 Servlet 开发](http://www.oschina.net/question/12_52027?sort=default&p=2#)
