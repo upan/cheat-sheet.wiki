@@ -40,7 +40,29 @@ JavaEE 当前版本是7，正在进行8版本的开发。Servlet 是Java EE下�
 * 一些 Listenser 类
 
 ## Servlet 配置文件
-Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 servlet 都必须在 web.xml 中定义并进行 URL 映射配置，配置示例
+Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 servlet 都必须在 web.xml 中定义并进行 URL 映射配置.
+
+加载顺序： *content-param --> listener --> filter --> servlet*
+通过查看3.0版本的xsd可以看到大概有以下一级节点：
+
+- context-param
+- filter
+- filter-mapping
+- listener
+- servlet
+- servlet-mapping
+- session-config
+- mime-mapping
+- welcome-file-list
+- error-page
+- jsp-config
+- security-constraint
+- login-config
+- security-role
+- message-destination
+- locale-encoding-mapping-list
+
+，配置示例
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE web-app PUBLIC "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN" 
