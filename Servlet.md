@@ -24,6 +24,7 @@
 
 
 ### 参考
+- [Java Servlet完全教程](http://www.importnew.com/14621.html)
 - [Servlet 工作原理解析](https://www.ibm.com/developerworks/cn/java/j-lo-servlet/)
 - [Servlet 3.0 介绍](http://www.oschina.net/question/12_8793)
 - [Servlet 4.0 草案](http://www.oschina.net/news/54158/servlet_4_0)
