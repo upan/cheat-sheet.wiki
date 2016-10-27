@@ -43,11 +43,22 @@ JavaEE 当前版本是7，正在进行8版本的开发。Servlet 是Java EE下�
 Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 servlet 都必须在 web.xml 中定义并进行 URL 映射配置.
 
 加载顺序： *content-param --> listener --> filter --> servlet*
-通过查看3.0版本的xsd可以看到大概有以下一级节点：
+，通过查看3.0版本的xsd可以看到大概有以下一级节点：
 
 - context-param
+    - param-name
+    - param-value
 - filter
+    - filter-name
+    - filter-class ：The fully qualified classname of the filter
+    - async-supported
+    - init-param
+         - param-name
+         - param-value
 - filter-mapping
+    - filter-name
+    - url-pattern
+    - dispatcher
 - listener
 - servlet
 - servlet-mapping
