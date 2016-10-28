@@ -130,6 +130,6 @@ Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 serv
 - [红薯:初学 Java Web 开发，请远离各种框架，从 Servlet 开发](http://www.oschina.net/question/12_52027?sort=default&p=2#)
 - [Servlet 3.0 新特性详解](http://www.ibm.com/developerworks/cn/java/j-lo-servlet30/)  
 - [JSR-000315 Java Servlet 3.0 规范](http://jcp.org/aboutJava/communityprocess/final/jsr315/index.html)
-
+- [Web.xml详解](http://blog.csdn.net/believejava/article/details/43229361)
 
 
