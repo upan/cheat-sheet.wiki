@@ -308,3 +308,6 @@ security-role元素给出安全角色的一个列表，这些角色将出现在s
      </listener-class>  
   </listener>  
 ```
+
+## 参考
+- [Web.xml详解](http://blog.csdn.net/believejava/article/details/43229361)
