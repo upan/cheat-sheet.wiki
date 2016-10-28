@@ -89,10 +89,10 @@ Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 serv
 ，配置示例
 ```
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE web-app PUBLIC "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN" 
-                         "http://java.sun.com/dtd/web-app_2_3.dtd">
+<web-app xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd"
+         version="3.0">
 <web-app>
- 
     <filter>
         <filter-name>helloFilter</filter-name>
         <filter-class>demo.HelloFilter</filter-class>
@@ -126,3 +126,9 @@ Java Web 项目还需要一个非常重要的配置文件 web.xml ，每个 serv
 - [Servlet 4.0 草案](http://www.oschina.net/news/54158/servlet_4_0)
 - [Servlet的历史与规范](http://blog.csdn.net/u010297957/article/details/51498018)
 - [红薯:初学 Java Web 开发，请远离各种框架，从 Servlet 开发](http://www.oschina.net/question/12_52027?sort=default&p=2#)
+- [Servlet 3.0 新特性详解](http://www.ibm.com/developerworks/cn/java/j-lo-servlet30/)  
+- [JSR-000315 Java Servlet 3.0 规范](http://jcp.org/aboutJava/communityprocess/final/jsr315/index.html)
+
+
+
+
