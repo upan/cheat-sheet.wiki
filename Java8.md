@@ -6,6 +6,10 @@ Java8
 * [Java8简明指南](http://ifeve.com/java8/)
 * [Java 8学习资料汇总](http://ifeve.com/java8-learning-resources/)
 
+### 集合
+*  [ArrayBlockingQueue]
+*  [ConcurrentHashMap]
+*  []
 ### Stream
 * [Java 8 中的 Streams API 详解 IBM](http://www.ibm.com/developerworks/cn/java/j-lo-java8streamapi/)
 * [Java8初体验（二）Stream语法详解](http://ifeve.com/stream/)
