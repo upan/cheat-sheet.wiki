@@ -44,7 +44,7 @@ Welcome to the mylink wiki!
                        是Netflix 公司开发用来处理依赖隔离的框架,同时也是可以帮我们做依赖服务的治理和监控.  
                        [介绍](http://hot66hot.iteye.com/blog/2155036)
 - 服务发现
-    - Zookeeper [source](https://github.com/apache/zookeeper)
+    - Zookeeper [source](https://github.com/apache/zookeeper)  [总结](https://github.com/upan/cheat-sheet/wiki/ZooKeeper)
     - Consul [source](https://github.com/hashicorp/consul)，Motan在使用
 - 配置管理 zk,console
 - 计划任务
