@@ -50,6 +50,9 @@ Welcome to the mylink wiki!
 - 计划任务
     - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
     - Elastic-Job [code](https://github.com/dangdangdotcom/elastic-job),是一个分布式调度解决方案
+- 分布式发号器
+   - http://www.importnew.com/22211.html
+   - http://www.cnblogs.com/flystar32/p/uuid.html
 - 异步通讯
     - Netty [site](http://netty.io/) [code](https://github.com/netty/netty),
             [User guide for 4.x](http://netty.io/wiki/user-guide-for-4.x.html)
