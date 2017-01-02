@@ -53,6 +53,9 @@ Welcome to the mylink wiki!
 - 分布式发号器
    - http://www.importnew.com/22211.html
    - http://www.cnblogs.com/flystar32/p/uuid.html
+   - [服务化框架－分布式Unique ID的生成方法一览](http://calvin1978.blogcn.com/articles/uuid.html)
+   - [业务系统需要什么样的ID生成器](http://ericliang.info/what-kind-of-id-generator-we-need-in-business-systems/)
+   - 小米 [chronos](https://github.com/XiaoMi/chronos)高可用、高性能、提供全局唯一而且严格单调递增timestamp 服务的服务
 - 异步通讯
     - Netty [site](http://netty.io/) [code](https://github.com/netty/netty),
             [User guide for 4.x](http://netty.io/wiki/user-guide-for-4.x.html)
