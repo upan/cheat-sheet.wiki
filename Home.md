@@ -34,6 +34,8 @@ Welcome to the mylink wiki!
     - RabbitMQ [site](http://www.rabbitmq.com/)
     - Apache ActiveMQ - 实现JMS规范的消息队列 
     - [RocketMQ](https://github.com/alibaba/RocketMQ) - 阿里开源分布式消息队列
+    - [Disruptor](https://github.com/LMAX-Exchange/disruptor) 
+      是英国外汇交易公司LMAX开发的一个高性能队列，研发的初衷是解决内存队列的延迟问题
 - 服务治理 
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
     - DubboX [code](https://github.com/dangdangdotcom/dubbox)，当当在dubbo基础上提供的增强版本
@@ -73,7 +75,9 @@ Welcome to the mylink wiki!
     - Mycat [site](http://www.mycat.org.cn/),分布式数据库中间件,基于Cobar 
     - TDDL（Taobao Distributed Data Layer) [code](https://github.com/alibaba/tb_tddl),
 主要解决了分库分表对应用的透明化以及异构数据库之间的数据复制，它是一个基于集中式配置的jdbc datasource实现，具有主备，读写分离，动态数据库配置等功能。
-    - sharding-jdbc[site](https://github.com/dangdangdotcom/sharding-jdbc) ,是一个轻量级的关系型数据库中间件，提供分库分表、读写分离和柔性事务等功能。
+    - MTDDL（Meituan Distributed Data Layer）暂未开源 [简介](http://tech.meituan.com/mtddl.html)
+    - [Atlas](https://github.com/Qihoo360/Atlas) 是由 Qihoo 360公司Web平台部基础架构团队开发维护的一个基于MySQL协议的数据中间层项目。
+    - sharding-jdbc[site](https://github.com/dangdangdotcom/sharding-jdbc) ,是当当开发的一个轻量级的关系型数据库中间件，提供分库分表、读写分离和柔性事务等功能。
 - 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
     - C3P0 ,是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
