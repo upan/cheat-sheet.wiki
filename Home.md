@@ -45,10 +45,11 @@ Welcome to the mylink wiki!
     - Hystrix [code](https://github.com/Netflix/Hystrix),
                        是Netflix 公司开发用来处理依赖隔离的框架,同时也是可以帮我们做依赖服务的治理和监控.  
                        [介绍](http://hot66hot.iteye.com/blog/2155036)
+    - [Pigeon](https://github.com/dianping/pigeon)Pigeon是一个分布式服务通信框架（RPC），在大众点评内部广泛使用，是大众点评最基础的底层框架之一。
 
 - 服务发现
     - Zookeeper [source](https://github.com/apache/zookeeper)  [总结](https://github.com/upan/cheat-sheet/wiki/ZooKeeper)
-    - Consul [source](https://github.com/hashicorp/consul)，Motan在使用
+    - [Consul](https://github.com/hashicorp/consul)，Motan在使用,据说官方自己都没大量使用。
     - [etcd](https://github.com/coreos/etcd/) 是一个应用在分布式环境下的 key/value 存储服务。
 
 - 配置管理 zk,console
