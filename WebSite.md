@@ -27,10 +27,12 @@ WebSite
 * [InfoQ 中文网](http://www.infoq.com/cn)
 
 ## 团队博客
-* [美团技术博客](http://tech.meituan.com/)
-* [码农周刊](http://weekly.manong.io/)
 * [阿里中间件技术团队](http://jm.taobao.org/)
+* [百度LAMP](http://lamp.baidu.com/)
+* [美团技术博客](http://tech.meituan.com/)
+* [奇虎360技术博客](http://blogs.360.cn/)
 * [UC技术团队](http://tech.uc.cn/)
+* [码农周刊](http://weekly.manong.io/)
 
 ## 英文
 * [http://www.programcreek.com/](http://www.programcreek.com/)
