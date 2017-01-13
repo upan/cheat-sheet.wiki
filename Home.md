@@ -80,6 +80,7 @@ Welcome to the mylink wiki!
 主要解决了分库分表对应用的透明化以及异构数据库之间的数据复制，它是一个基于集中式配置的jdbc datasource实现，具有主备，读写分离，动态数据库配置等功能。
     - MTDDL（Meituan Distributed Data Layer）暂未开源 [简介](http://tech.meituan.com/mtddl.html)
     - [Atlas](https://github.com/Qihoo360/Atlas) 是由 Qihoo 360公司Web平台部基础架构团队开发维护的一个基于MySQL协议的数据中间层项目。
+    - [DBProxy](https://github.com/Meituan-Dianping/DBProxy)是由美团点评公司技术工程部DBA团队（北京）开发维护的一个基于MySQL协议的数据中间层。基于360的Atlas。
     - sharding-jdbc[site](https://github.com/dangdangdotcom/sharding-jdbc) ,是当当开发的一个轻量级的关系型数据库中间件，提供分库分表、读写分离和柔性事务等功能。
 - 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
