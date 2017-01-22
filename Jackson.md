@@ -5,6 +5,13 @@ Jackson有1.x系列和2.x系列，在不通的包下面，如果项目同时引�
 
 - [http://wiki.fasterxml.com/JacksonHome](http://wiki.fasterxml.com/JacksonHome)
 
+2.x 官方说明及文档文档
+https://github.com/FasterXML/jackson-docs
+
+
+各个组件的文档
+https://github.com/FasterXML/jackson-core/wiki
+https://github.com/FasterXML/jackson-docs/wiki/JacksonAnnotations
 https://github.com/FasterXML/jackson-databind/wiki/Databind-Annotations
 
 ## 2.x 组件及分工
