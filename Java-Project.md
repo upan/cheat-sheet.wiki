@@ -53,7 +53,7 @@ Java Project
 * [Guice](https://github.com/google/guice)：轻量级注入框架，功能强大。
 
 ### Json
-* [Jackson](http://jackson.codehaus.org/), Jackson 是一个 Java 用来处理 JSON 格式数据的类库，性能非常好。[在线文档](https://github.com/FasterXML/jackson-docs)。
+* [Jackson](http://jackson.codehaus.org/), Jackson 是一个 Java 用来处理 JSON 格式数据的类库，性能非常好。[在线文档](https://github.com/FasterXML/jackson-docs)。[整理收集](https://github.com/upan/cheat-sheet/wiki/Jackson)
 * [fastjson](https://github.com/alibaba/fastjson) 是一个性能很好的 Java 语言实现的 JSON 解析器和生成器，来自阿里巴巴的工程师开发。[在线文档](https://github.com/alibaba/fastjson/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)。
 
 ### 日志
