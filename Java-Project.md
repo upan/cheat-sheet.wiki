@@ -1,7 +1,7 @@
 Java Project
 
 ## 编译和运行
-- javac
+- javac , [javac使用说明](https://github.com/upan/cheat-sheet/wiki/javac)
 - java
 
 ## JDK
