@@ -1,6 +1,9 @@
 #Redis
 
 ## Redis集群
+- [Twemproxy](https://github.com/twitter/twemproxy/) ,Twemproxy是一种代理分片机制,由Twitter开源。Twemproxy作为代理,可接受来自多个程序的访问,按照路由规则,转发给后台的各个Redis服务器,再原路返回。
+- Redis Cluster
+- [Codis](https://github.com/CodisLabs/codis) 是一个分布式 Redis 解决方案, 对于上层的应用来说, 连接到 Codis Proxy 和连接原生的 Redis Server 没有明显的区别 (不支持的命令列表), 上层应用可以像使用单机的 Redis 一样使用, Codis 底层会处理请求的转发, 不停机的数据迁移等工作, 所有后边的一切事情, 对于前面的客户端来说是透明的, 可以简单的认为后边连接的是一个内存无限大的 Redis 服务.
 
 ## Redis监控&分析
 
@@ -14,3 +17,8 @@ redis-faina 是通过Redis的MONITOR命令来实现的，通过对在Redis上执
 
 - [ssdb](http://ssdb.io/zh_cn/)，[project](https://github.com/ideawu/ssdb),一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis.八卦，作者目前是懒投资联合创始人。
 - [LedisDB](https://github.com/siddontang/ledisdb)，是一个参考ssdb，采用Go实现，底层基于leveldb，类似Redis的高性能nosql数据库，提供了kv，list，hash以及zset数据结构的支持。 [官方介绍](http://blog.csdn.net/siddontang/article/details/25490903)
+
+## 参考
+- [Redis监控方法 Redis监控技巧](http://www.redisfans.com/?p=55),收集整理了很多监控和分析工具。
+- [Redis Masterclass - Part 1, Configuration](http://snmaynard.com/2013/01/14/redis-masterclass-part-one-configuring-redis/)
+- [Redis Masterclass - Part 2, Monitoring](http://snmaynard.com/2013/01/22/redis-masterclass-part-two-monitoring-redis/)
