@@ -27,6 +27,7 @@ Welcome to the mylink wiki!
        Java客户端[jedis](https://github.com/xetorthio/jedis)
           - [Redis 命令参考](http://doc.redisfans.com/)
           - [Redis 命令手册](http://www.redis.net.cn/order/)
+          - [UPAN Redis总结](https://github.com/upan/cheat-sheet/wiki/redis)
     - [Caffeine](https://github.com/ben-manes/caffeine) - A high performance caching library for Java 8
     - [EhCache](http://www.ehcache.org/) - Distributed general purpose cache.
 - 消息队列
