@@ -1,6 +1,6 @@
 ### 站点
 * [技术站点](https://github.com/upan/cheat-sheet/wiki/WebSite)
-* [Blog](https://github.com/upan/cheat-sheet/wiki/Blogs)
+* [仓鼠派](https://github.com/upan/cheat-sheet/wiki/Blogs)
 
 ### 工具
 * [常用工具](https://github.com/upan/cheat-sheet/wiki/Tools)
