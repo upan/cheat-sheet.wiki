@@ -186,3 +186,4 @@ log4j.logger.com.holic.log4j=debug
 
 ## 参考：
 - [http://www.cnblogs.com/ITtangtang/p/3926665.html](http://www.cnblogs.com/ITtangtang/p/3926665.html)
+- [https://github.com/upan/cheat-sheet/wiki/log4j-config](https://github.com/upan/cheat-sheet/wiki/log4j-config)
