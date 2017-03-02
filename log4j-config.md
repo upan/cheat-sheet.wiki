@@ -183,6 +183,11 @@ log4j.logger.com.holic.log4j=debug
 ### 配合SLF4J使用
 ### 性能优化
 
+### 配置文件位置
+CLASSPATH
+
+或者在IDEA中添加运行参数    
+-Dlog4j.configuration=file:/E:\bang\code\duck\flight-duck\flight-duck-port\src\main\resources\log4j.properties 
 
 ## 参考：
 - [http://www.cnblogs.com/ITtangtang/p/3926665.html](http://www.cnblogs.com/ITtangtang/p/3926665.html)
