@@ -22,3 +22,9 @@
 - [CHRIS GUILLEBEAU](https://chrisguillebeau.com/),旅游&微创业
 
 - [Matthew Kepnes)](http://www.nomadicmatt.com/) 旅游省钱攻略，马修已经以博主Nomadic Matt而闻名于世。他在自己的博客上实时更新自己的旅游见闻，以及各种省钱攻略。很多驴友根据他提供的攻略都得到了每年乘坐几次免费航班的机会。近期他写了一本名为《旅行的终极省钱攻略》(The Ultimate Travel Hacking Guide)，详细讲诉了他在这八年半的旅行过程中总结出的“终极省钱攻略”。
+
+- [孤独星球  lonely-planet](http://www.lonelyplanet.com/news/region/asia/)
+
+- 美国一名做叫丹尼尔·吉拉斯皮(Daniel Gillaspia)的旅行达人和他的朋友用408美元(约合人民币2765元)实现了价值5.2万美元(约合人民币35.2万元)的旅行,整个花销还不到整个行程原价的百分之一。
+
+- 
