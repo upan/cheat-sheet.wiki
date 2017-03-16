@@ -15,3 +15,10 @@
 - [免费的计算机编程类中文书籍](https://github.com/justjavac/free-programming-books-zh_CN)
 
 - [不止是Android，Github超高影响力开源大放送，学习开发必备教科书](http://www.cnblogs.com/liushilin/p/6378607.html)
+
+
+## 国外旅游达人个人网站
+
+- [CHRIS GUILLEBEAU](https://chrisguillebeau.com/),旅游&微创业
+
+- [Matthew Kepnes)](http://www.nomadicmatt.com/) 旅游省钱攻略，马修已经以博主Nomadic Matt而闻名于世。他在自己的博客上实时更新自己的旅游见闻，以及各种省钱攻略。很多驴友根据他提供的攻略都得到了每年乘坐几次免费航班的机会。近期他写了一本名为《旅行的终极省钱攻略》(The Ultimate Travel Hacking Guide)，详细讲诉了他在这八年半的旅行过程中总结出的“终极省钱攻略”。
