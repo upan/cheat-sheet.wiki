@@ -29,4 +29,5 @@
 - [http://uponarriving.com/](http://uponarriving.com/) 美国一名做叫丹尼尔·吉拉斯皮(Daniel Gillaspia)的旅行达人和他的朋友用408美元(约合人民币2765元)实现了价值5.2万美元(约合人民币35.2万元)的旅行,整个花销还不到整个行程原价的百分之一。
 这是他的网站
 
+这篇报道很不错：http://www.thisisinsider.com/how-to-get-more-miles-points-rewards-tricks-2016-11
 - 
