@@ -10,7 +10,8 @@
 * [Git](https://github.com/upan/cheat-sheet/wiki/Git)
 
 ### DB
-* [DB](https://github.com/upan/cheat-sheet/wiki/DB)
+* [MySQL](https://github.com/upan/cheat-sheet/wiki/MySQL)
+
 ### 项目
 * [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project)
 * [Jvm](https://github.com/upan/cheat-sheet/wiki/JVM)
