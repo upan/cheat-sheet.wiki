@@ -9,8 +9,9 @@
 * [Shell](https://github.com/upan/cheat-sheet/wiki/Linux-Shell)
 * [Git](https://github.com/upan/cheat-sheet/wiki/Git)
 
-### DB
+### 存储
 * [MySQL](https://github.com/upan/cheat-sheet/wiki/MySQL)
+* [NoSQL](https://github.com/upan/cheat-sheet/wiki/NoSQL)
 
 ### 项目
 * [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project)
@@ -18,7 +19,7 @@
 * [.Net](https://github.com/upan/cheat-sheet/wiki/.Net-Project)
 * [Javascript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
 * [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
-* [NoSQL](https://github.com/upan/cheat-sheet/wiki/NoSQL)
+
 
 ### 其他
 * [Book](https://github.com/upan/cheat-sheet/wiki/Books)
