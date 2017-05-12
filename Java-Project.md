@@ -47,7 +47,8 @@ Java Project
 * [MyBatis-spring 中文文档](http://mybatis.github.io/spring/zh/)
 
 ## View
-* [FreeMaker](http://freemarker.org/),[中文文档](https://sourceforge.net/projects/freemarker/files/chinese-manual/FreeMarker_Manual_zh_CN.pdf/download)
+* [FreeMaker](http://freemarker.org/),[freemarker 官方文档](http://freemarker.org/docs/)
+* [FreeMaker中文文档](https://sourceforge.net/projects/freemarker/files/chinese-manual/FreeMarker_Manual_zh_CN.pdf/download)
 * [Velocity](http://velocity.apache.org/)
 
 ## IOC
