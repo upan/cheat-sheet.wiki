@@ -1,3 +1,5 @@
+### 编辑器
+* sublime, [sublime常用配置](https://github.com/upan/cheat-sheet/wiki/sublime-config)
 
 ### Java 
 * [Java 工具单开一页](https://github.com/upan/mylink/wiki/Java-Tools)
