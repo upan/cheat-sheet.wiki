@@ -18,6 +18,8 @@ Welcome to the mylink wiki!
     - [Pro Git v2](https://git-scm.com/book/zh/v2)
 - [Maven](https://github.com/upan/cheat-sheet/wiki/maven)
     - [Apache Maven](http://maven.apache.org/)
+    - [Lifecycle 生命周期介绍](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
+    - [Run 运行](http://maven.apache.org/run.html)
 
 ## 中间件
 
