@@ -34,5 +34,7 @@ WebSite
 * [UC技术团队](http://tech.uc.cn/)
 * [码农周刊](http://weekly.manong.io/)
 
-## 英文
-* [http://www.programcreek.com/](http://www.programcreek.com/)
+## API商城
+* [阿里云 API市场](https://market.aliyun.com/data)
+* [京东万象](http://wx.jcloud.com/)
+* [京东云市场](http://market.jcloud.com/cloud/index.action)
