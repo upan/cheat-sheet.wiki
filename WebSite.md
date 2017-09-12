@@ -43,3 +43,6 @@ WebSite
 
 ## 面试题及算法
 - [ciaoshen](http://www.ciaoshen.com)
+
+## 技术选型
+- [小米-服务端技术选型](http://xielong.me/2015/04/17/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%8A%80%E6%9C%AF%E9%80%89%E5%9E%8B/)
