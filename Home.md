@@ -121,3 +121,7 @@ Welcome to the mylink wiki!
 - 文件系统
     - TFS
 
+- 黑话系列
+    - [架构黑话](https://github.com/upan/cheat-sheet/wiki/architecture-slang)
+    - [DB黑话]()
+    - [IO黑话]()
