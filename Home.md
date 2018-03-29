@@ -52,6 +52,7 @@ Welcome to the mylink wiki!
                        是Netflix 公司开发用来处理依赖隔离的框架,同时也是可以帮我们做依赖服务的治理和监控.  
                        [介绍](http://hot66hot.iteye.com/blog/2155036)
     - [Pigeon](https://github.com/dianping/pigeon)Pigeon是一个分布式服务通信框架（RPC），在大众点评内部广泛使用，是大众点评最基础的底层框架之一。
+    - [Tars](https://github.com/Tencent/Tars),Tars腾讯开源的基于名字服务使用Tars协议的高性能RPC开发框架，配套一体化的运营管理平台，并通过伸缩调度，实现运维半托管服务。
 
 - 服务发现
     - Zookeeper [source](https://github.com/apache/zookeeper)  [总结](https://github.com/upan/cheat-sheet/wiki/ZooKeeper)
