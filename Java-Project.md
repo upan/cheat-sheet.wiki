@@ -8,6 +8,22 @@ Java Project
 * JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
 
+## JVM 官方配置详解
+虚拟机参数设置文档
+
+* 官方文档
+    1. Java1.7 [http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
+    2. Java1.8 [http://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html)
+
+* 非官方文档
+    1. http://www.jvmer.com/jvm-xx-%E5%8F%82%E6%95%B0%E4%BB%8B%E7%BB%8D/
+    2. http://q-redux.blogspot.com/2011/01/inspecting-hotspot-jvm-options.html
+
+垃圾回收(GC)相关官方文档
+* [https://blogs.oracle.com/poonam/entry/understanding_cms_gc_logs](https://blogs.oracle.com/poonam/entry/understanding_cms_gc_logs)
+* [http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html](http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html)
+
+
 ## 集合
 * [Java 集合 UML图](http://www.karambelkar.info/2012/06/java-1.7-collections---uml-class-diagrams/)
    作者绘制的Java Collection APIs ( List, Set, Queue, & Map)类图。点击类图可以查看大图。
