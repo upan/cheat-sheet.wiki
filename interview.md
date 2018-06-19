@@ -1,12 +1,14 @@
 ## Interview项目和帖子整理
 
-### 算法
-- [ciaoshen](http://www.ciaoshen.com)
-
 ### 后端
 
-#### 项目
+#### 汇总
 - [后端架构师技术图谱](https://github.com/xingshaocheng/architect-awesome)
+- [Java-Interview 中文](https://github.com/crossoverJie/Java-Interview)
+- [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns)
+
+#### 算法
+- [ciaoshen](http://www.ciaoshen.com)
 
 #### 帖子
 
