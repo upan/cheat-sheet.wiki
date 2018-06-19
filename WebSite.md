@@ -40,6 +40,7 @@ WebSite
 - [hellojava-阿里毕玄](http://hellojava.info/)
 - [江南白衣-唯品会](http://calvin1978.blogcn.com/)
 - [占小狼-美团](https://www.jianshu.com/u/90ab66c248e6)
+- [编程一生-美团](http://www.cnblogs.com/xiexj/)
 
 ## API商城
 * [阿里云 API市场](https://market.aliyun.com/data)
