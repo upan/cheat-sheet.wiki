@@ -13,6 +13,7 @@
 #### 帖子
 
 - [阿里中间件 6 轮面试被砍的血泪总结](https://www.v2ex.com/t/439890?p=1)
+- [一个学渣的阿里之路](https://crossoverjie.top/2018/06/21/personal/Interview-experience/)
 
 #### 博客
 - [https://zacard.net/](https://zacard.net/)
