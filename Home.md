@@ -4,8 +4,7 @@ Welcome to the mylink wiki!
 [Github资源汇集](http://www.cnblogs.com/onewarden/p/4254096.html)
 
 ## 语言
-- [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project) ,
-   [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+- [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project) Java及JVM 相关
 - [C#](https://github.com/upan/cheat-sheet/wiki/.Net-Project)
 - [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
 - [JavaScript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
