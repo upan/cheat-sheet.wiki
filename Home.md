@@ -31,6 +31,7 @@ Welcome to the mylink wiki!
           - [UPAN Redis总结](https://github.com/upan/cheat-sheet/wiki/redis)
     - [Caffeine](https://github.com/ben-manes/caffeine) - A high performance caching library for Java 8
     - [EhCache](http://www.ehcache.org/) - Distributed general purpose cache.
+
 - 消息队列
     - Kafka [code](https://github.com/apache/kafka)
     - Jafka [code](https://github.com/adyliu/jafka),一个快速的分布式消息系统，Kafka的Java版本
@@ -40,6 +41,20 @@ Welcome to the mylink wiki!
     - [RocketMQ](https://github.com/alibaba/RocketMQ) - 阿里开源分布式消息队列
     - [Disruptor](https://github.com/LMAX-Exchange/disruptor) 
       是英国外汇交易公司LMAX开发的一个高性能队列，研发的初衷是解决内存队列的延迟问题
+
+- 数据库中间件
+    - MyBatis [code](https://github.com/mybatis/mybatis-3) [Mybatis-3 文档](http://www.mybatis.org/mybatis-3/)
+    - Cobar [code](https://github.com/alibaba/cobar),阿里基于MySQL的分布式数据库服务中间件
+    - Mycat [site](http://www.mycat.org.cn/),分布式数据库中间件,基于Cobar 
+    - TDDL（Taobao Distributed Data Layer) [code](https://github.com/alibaba/tb_tddl),
+主要解决了分库分表对应用的透明化以及异构数据库之间的数据复制，它是一个基于集中式配置的jdbc datasource实现，具有主备，读写分离，动态数据库配置等功能。
+    - MTDDL（Meituan Distributed Data Layer）暂未开源 [简介](http://tech.meituan.com/mtddl.html)
+    - [Atlas](https://github.com/Qihoo360/Atlas) 是由 Qihoo 360公司Web平台部基础架构团队开发维护的一个基于MySQL协议的数据中间层项目。
+    - [DBProxy](https://github.com/Meituan-Dianping/DBProxy)是由美团点评公司技术工程部DBA团队（北京）开发维护的一个基于MySQL协议的数据中间层。基于360的Atlas。
+    - sharding-jdbc[site](https://github.com/dangdangdotcom/sharding-jdbc) ,是当当开发的一个轻量级的关系型数据库中间件，提供分库分表、读写分离和柔性事务等功能。
+
+## 服务化
+
 - RPC & 服务治理 
     - [Spring Cloud](http://projects.spring.io/spring-cloud/) ,Spring Cloud 为开发者提供了在分布式系统（如配置管理、服务发现、断路器、智能路由、微代理、控制总线、一次性 Token、全局锁、决策竞选、分布式会话和集群状态）操作的开发工具。使用 Spring Cloud 开发者可以快速实现上述这些模式。
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
@@ -59,41 +74,40 @@ Welcome to the mylink wiki!
     - [Consul](https://github.com/hashicorp/consul)，Motan在使用,据说官方自己都没大量使用。
     - [etcd](https://github.com/coreos/etcd/) 是一个应用在分布式环境下的 key/value 存储服务。
 
+## 服务配套工程
+
 - 配置管理 zk,console
     - [Ctrip Apollo](https://github.com/ctripcorp/apollo)是携程框架部门研发的配置管理平台，能够集中化管理应用不同环境、不同集群的          配置，配置修改后能够实时推送到应用端，并且具备规范的权限、流程治理等特性。
+    - [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
+
 - 计划任务
     - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
     - Elastic-Job [code](https://github.com/dangdangdotcom/elastic-job),是一个分布式调度解决方案
+    - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎
+
 - 分布式发号器
    - http://www.importnew.com/22211.html
    - http://www.cnblogs.com/flystar32/p/uuid.html
    - [服务化框架－分布式Unique ID的生成方法一览](http://calvin1978.blogcn.com/articles/uuid.html)
    - [业务系统需要什么样的ID生成器](http://ericliang.info/what-kind-of-id-generator-we-need-in-business-systems/)
    - 小米 [chronos](https://github.com/XiaoMi/chronos)高可用、高性能、提供全局唯一而且严格单调递增timestamp 服务的服务
+
 - 异步通讯
     - Netty [site](http://netty.io/) [code](https://github.com/netty/netty),
             [User guide for 4.x](http://netty.io/wiki/user-guide-for-4.x.html)
             Netty提供异步的、事件驱动的网络应用程序框架和工具，用以快速开发高性能、高可靠性的网络服务器和客户端程序。
+
 - 序列化
     - FastJson [code](https://github.com/alibaba/fastjson)
     - Jackson [site](https://github.com/FasterXML/jackson),文档值得一读
     - Xstream
     - protobuf
     - thrift
-- 持久层
-    - MyBatis [code](https://github.com/mybatis/mybatis-3) [Mybatis-3 文档](http://www.mybatis.org/mybatis-3/)
-    - Cobar [code](https://github.com/alibaba/cobar),阿里基于MySQL的分布式数据库服务中间件
-    - Mycat [site](http://www.mycat.org.cn/),分布式数据库中间件,基于Cobar 
-    - TDDL（Taobao Distributed Data Layer) [code](https://github.com/alibaba/tb_tddl),
-主要解决了分库分表对应用的透明化以及异构数据库之间的数据复制，它是一个基于集中式配置的jdbc datasource实现，具有主备，读写分离，动态数据库配置等功能。
-    - MTDDL（Meituan Distributed Data Layer）暂未开源 [简介](http://tech.meituan.com/mtddl.html)
-    - [Atlas](https://github.com/Qihoo360/Atlas) 是由 Qihoo 360公司Web平台部基础架构团队开发维护的一个基于MySQL协议的数据中间层项目。
-    - [DBProxy](https://github.com/Meituan-Dianping/DBProxy)是由美团点评公司技术工程部DBA团队（北京）开发维护的一个基于MySQL协议的数据中间层。基于360的Atlas。
-    - sharding-jdbc[site](https://github.com/dangdangdotcom/sharding-jdbc) ,是当当开发的一个轻量级的关系型数据库中间件，提供分库分表、读写分离和柔性事务等功能。
 
 - 数据同步
     - [canal](https://github.com/alibaba/canal),阿里巴巴mysql数据库binlog的增量订阅&消费组件 。
     - [otter](https://github.com/alibaba/otter),阿里巴巴分布式数据库同步系统(解决中美异地机房)
+
 - 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
     - C3P0 ,是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
@@ -104,10 +118,12 @@ Welcome to the mylink wiki!
 
 - 模版引擎
     - FreeMarker
+
 - 日志
     - SLF4J
     - Apache Log4j
     - Apache Log4j 2 [source](https://github.com/apache/logging-log4j2)，升级版本
+
 - 工具类
     - Apache Commons
     - Google guava [source](https://github.com/google/guava)，该项目是 Google 的一个开源项目，包含许多 Google 核心的 Java 常用库
