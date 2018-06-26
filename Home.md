@@ -35,7 +35,7 @@ Welcome to the mylink wiki!
 
 ## 中间件
 
-- 缓存中间件
+- 缓存服务器
     - [Redis](http://redis.io/),
        [Commands](http://redis.io/commands),[Documentation](http://redis.io/documentation)
        Java客户端[jedis](https://github.com/xetorthio/jedis)
@@ -44,6 +44,13 @@ Welcome to the mylink wiki!
           - [UPAN Redis总结](https://github.com/upan/cheat-sheet/wiki/redis)
     - [Caffeine](https://github.com/ben-manes/caffeine) - A high performance caching library for Java 8
     - [EhCache](http://www.ehcache.org/) - Distributed general purpose cache.
+
+- 缓存中间件
+    - [x-pipe](https://github.com/ctripcorp/x-pipe) 
+       > X-Pipe是由携程框架部门研发的Redis多数据中心复制管理系统。基于Redis的Master-Slave复制协议，实现低延时、高可用的Redis多数据中心复制，并且提供一键机房切换，复制监控、异常报警等功能。
+    - [Feeyo-RedisProxy](https://github.com/variflight/feeyo-redisproxy)
+       > 一个分布式 Redis 解决方案, 上层应用可以像使用单机的 Redis 一样使用, RedisProxy 底层会处理请求的分发，一切对你无感 ～
+       > 内部的服务能力，当前单节点RedisProxy，日处理查询量50亿+， QPS维持在( 50K～80K )
 
 - 消息队列
     - Kafka [code](https://github.com/apache/kafka)
