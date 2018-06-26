@@ -18,6 +18,11 @@ Welcome to the mylink wiki!
     - [Apache Maven](http://maven.apache.org/)
     - [Lifecycle 生命周期介绍](http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html)
     - [Run 运行](http://maven.apache.org/run.html)
+- [Gradle](https://gradle.org/),从移动应用到微型服务，从小型初创企业到大企业，Gradle帮助团队更快地构建、自动化和交付更好的软件。
+- [Jenkins](https://jenkins.io/),Build great things at any scale,CI工具
+- [Nexus](https://www.sonatype.com/download-nexus-repository-trial)，用于创建Maven私服
+- [Gitlab](https://about.gitlab.com/)
+
 
 ## 服务器
 
