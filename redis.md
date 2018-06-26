@@ -29,7 +29,9 @@ redis-faina 是通过Redis的MONITOR命令来实现的，通过对在Redis上执
 - [ssdb](http://ssdb.io/zh_cn/)，[project](https://github.com/ideawu/ssdb),一个高性能的支持丰富数据结构的 NoSQL 数据库, 用于替代 Redis.八卦，作者目前是懒投资联合创始人。
 - [LedisDB](https://github.com/siddontang/ledisdb)，是一个参考ssdb，采用Go实现，底层基于leveldb，类似Redis的高性能nosql数据库，提供了kv，list，hash以及zset数据结构的支持。 [官方介绍](http://blog.csdn.net/siddontang/article/details/25490903)
 
+
 ## 他山之石
+- [Redis 如何分布式，来看京东金融的设计与实践](https://mp.weixin.qq.com/s/3iN8ZozP6lhPnz_KAmgc-w?)
 - [一线码农 -- 15天玩转redis](http://www.cnblogs.com/huangxincheng/category/755864.html)
 
 ## 参考
