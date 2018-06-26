@@ -54,6 +54,7 @@ Java Project
 - [Dropwizard](https://www.dropwizard.io),是一个对开发和运维友好的，高性能的，用于Restful web服务的框架
     -[awesome-dropwizard](https://github.com/stve/awesome-dropwizard)
 - [Vert.x](https://vertx.io/),是在JVM平台进行反应式编程的工具箱
+    -[使用Vertx构建微服务](https://www.cnblogs.com/luxiaoxun/p/7693640.html)
 
 ## Java专题
 - [Java 核心技术专题](http://www.ibm.com/developerworks/cn/java/coretech/?ca=j-r#show-hide)
