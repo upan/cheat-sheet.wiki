@@ -7,7 +7,7 @@
 - [ Redis的部署使用文档 ](http://elain.blog.51cto.com/3339379/705846/)
 
 ## Redis中间件
-- Redis Cluster，官方方案
+- [Redis Cluster](http://www.redis.cn/topics/cluster-tutorial.html)，官方集群方案
 - [x-pipe](https://github.com/ctripcorp/x-pipe) 
        > X-Pipe是由携程框架部门研发的Redis多数据中心复制管理系统。基于Redis的Master-Slave复制协议，实现低延时、高可用的Redis多数据中心复制，并且提供一键机房切换，复制监控、异常报警等功能。
 - [Feeyo-RedisProxy](https://github.com/variflight/feeyo-redisproxy)
