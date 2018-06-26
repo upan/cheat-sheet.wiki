@@ -12,6 +12,7 @@
 
 ### 存储
 * [MySQL](https://github.com/upan/cheat-sheet/wiki/MySQL)
+* [Redis](https://github.com/upan/cheat-sheet/wiki/redis)
 * [NoSQL](https://github.com/upan/cheat-sheet/wiki/NoSQL)
 
 ### 项目
