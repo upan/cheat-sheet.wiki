@@ -21,8 +21,12 @@ Welcome to the mylink wiki!
 
 ## 服务器
 
-    - Tomcat
-    - Jetty
+- [Nginx](http://nginx.org/)
+    - [官方文档](http://nginx.org/en/docs/)
+    - [从一份配置清单详解 Nginx 服务器配置](https://www.v2ex.com/t/465840)
+- [Tengine](http://tengine.taobao.org/),Tengine是由淘宝网发起的Web服务器项目。它在Nginx的基础上，针对大访问量网站的需求，添加了很多高级功能和特性。
+- [Tomcat](https://tomcat.apache.org/),is an open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies. The Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket specifications are developed under the Java Community Process.
+- [Jetty](http://www.eclipse.org/jetty/),Eclipse Jetty provides a Web server and javax.servlet container, plus support for HTTP/2, WebSocket, OSGi, JMX, JNDI, JAAS and many other integrations. These components are open source and available for commercial use and distribution.
 
 ## 中间件
 
