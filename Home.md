@@ -5,7 +5,6 @@ Welcome to the mylink wiki!
 
 ## 语言
 - [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project) Java及JVM 相关
-- [C#](https://github.com/upan/cheat-sheet/wiki/.Net-Project)
 - [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
 - [JavaScript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
 - [Shell](https://github.com/upan/cheat-sheet/wiki/Linux-Shell)
