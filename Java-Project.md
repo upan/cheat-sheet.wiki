@@ -2,9 +2,9 @@ Java Project
 
 ## 代码规范
 - [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-- [阿里巴巴Java开发手册](https://github.com/alibaba/p3c),本手册以 Java 开发者为中心视角，划分为编程规约、异常日志、 单元测试、 安全规约、 MySQL 数据库、 工程结构、 设
-计规约七个维度，再根据内容特征，细分成若干二级子目录。根据约束力强弱及故障敏感性，规约依次分为强制、推荐、参考三大类。 
-- [唯品会Java开发手册](https://vipshop.github.io/vjtools/#/standard/),项目地址[https://github.com/vipshop/vjtools](https://github.com/vipshop/vjtools)以阿里巴巴Java开发手册为基础，结合唯品会的内部经验，参考《Clean Code》、《Effective Java》等重磅资料，增补了一些条目，同时删减了一些相对不那么通用的规则。
+- [SEI CERT Oracle Coding Standard for Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java)
+- [阿里巴巴Java开发手册](https://github.com/alibaba/p3c),本手册以 Java 开发者为中心视角，划分为编程规约、异常日志、 单元测试、 安全规约、 MySQL 数据库、 工程结构、 设计规约七个维度，再根据内容特征，细分成若干二级子目录。根据约束力强弱及故障敏感性，规约依次分为强制、推荐、参考三大类。 另外还配备了IDE插件。
+- [唯品会Java开发手册](https://vipshop.github.io/vjtools/#/standard/),项目地址[https://github.com/vipshop/vjtools](https://github.com/vipshop/vjtools)以阿里巴巴Java开发手册为基础，结合唯品会的内部经验，参考《Clean Code》、《Effective Java》等重磅资料，增补了一些条目，同时删减了一些相对不那么通用的规则。另外还贴心的提供了IDE 模版和 Sonar 规则。
 
 ## 编译和运行
 - javac , [javac使用说明](https://github.com/upan/cheat-sheet/wiki/javac)
