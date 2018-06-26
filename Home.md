@@ -102,13 +102,12 @@ Welcome to the mylink wiki!
 
 - 计划任务
     - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
-    - Elastic-Job [code](https://github.com/dangdangdotcom/elastic-job),是一个分布式调度解决方案
-    - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎
-    - [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台
+        - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
+    - [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
+    - [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台,[文档](https://vipshop.github.io/Saturn/)
        >Saturn (任务调度系统)是唯品会开源的一个分布式任务调度平台，取代传统的Linux Cron/Spring Batch Job的方式，做到全域统一配置，
        >统一监控，任务高可用以及分片并发处理。
-
-Saturn是在当当开源的Elastic Job基础上，结合各方需求和我们的实践见解改良而成。
+       >Saturn是在当当开源的Elastic Job基础上，结合各方需求和我们的实践见解改良而成。
 
 - 分布式发号器
    - http://www.importnew.com/22211.html
