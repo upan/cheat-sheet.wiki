@@ -1,10 +1,11 @@
 Java Project
 
 ## 代码规范
-- [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
-- [SEI CERT Oracle Coding Standard for Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java)
-- [阿里巴巴Java开发手册](https://github.com/alibaba/p3c),本手册以 Java 开发者为中心视角，划分为编程规约、异常日志、 单元测试、 安全规约、 MySQL 数据库、 工程结构、 设计规约七个维度，再根据内容特征，细分成若干二级子目录。根据约束力强弱及故障敏感性，规约依次分为强制、推荐、参考三大类。 另外还配备了IDE插件。
-- [唯品会Java开发手册](https://vipshop.github.io/vjtools/#/standard/),项目地址[https://github.com/vipshop/vjtools](https://github.com/vipshop/vjtools)以阿里巴巴Java开发手册为基础，结合唯品会的内部经验，参考《Clean Code》、《Effective Java》等重磅资料，增补了一些条目，同时删减了一些相对不那么通用的规则。另外还贴心的提供了IDE 模版和 Sonar 规则。
+>收集大厂的代码规范
+1. [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)
+1. [SEI CERT Oracle Coding Standard for Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java)
+1. [阿里巴巴Java开发手册](https://github.com/alibaba/p3c),本手册以 Java 开发者为中心视角，划分为编程规约、异常日志、 单元测试、 安全规约、 MySQL 数据库、 工程结构、 设计规约七个维度，再根据内容特征，细分成若干二级子目录。根据约束力强弱及故障敏感性，规约依次分为强制、推荐、参考三大类。 另外还配备了IDE插件。
+1. [唯品会Java开发手册](https://vipshop.github.io/vjtools/#/standard/),项目地址[https://github.com/vipshop/vjtools](https://github.com/vipshop/vjtools)以阿里巴巴Java开发手册为基础，结合唯品会的内部经验，参考《Clean Code》、《Effective Java》等重磅资料，增补了一些条目，同时删减了一些相对不那么通用的规则。另外还贴心的提供了IDE 模版和 Sonar 规则。
 
 ## 编译和运行
 - javac , [javac使用说明](https://github.com/upan/cheat-sheet/wiki/javac)
@@ -15,17 +16,18 @@ Java Project
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
 
 ## JVM 官方配置详解
-虚拟机参数设置文档
 
-* 官方文档
+### 虚拟机参数设置文档
+
+1. 官方文档
     1. Java1.7 [http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html](http://www.oracle.com/technetwork/java/javase/tech/vmoptions-jsp-140102.html)
     2. Java1.8 [http://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html](http://docs.oracle.com/javase/8/docs/technotes/tools/unix/java.html)
 
-* 非官方文档
+2. 非官方文档
     1. http://www.jvmer.com/jvm-xx-%E5%8F%82%E6%95%B0%E4%BB%8B%E7%BB%8D/
     2. http://q-redux.blogspot.com/2011/01/inspecting-hotspot-jvm-options.html
 
-垃圾回收(GC)相关官方文档
+### 垃圾回收(GC)相关官方文档
 * [https://blogs.oracle.com/poonam/entry/understanding_cms_gc_logs](https://blogs.oracle.com/poonam/entry/understanding_cms_gc_logs)
 * [http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html](http://www.oracle.com/technetwork/java/javase/gc-tuning-6-140523.html)
 
@@ -48,7 +50,10 @@ Java Project
 - [web.xml 配置文件元素详解](https://github.com/upan/cheat-sheet/wiki/web-xml-config)
 
 ## Web框架
-- Spring MVC
+- Spring MVC,目前的事实标准
+- [Dropwizard](https://www.dropwizard.io),是一个对开发和运维友好的，高性能的，用于Restful web服务的框架
+    -[awesome-dropwizard](https://github.com/stve/awesome-dropwizard)
+- [Vert.x](https://vertx.io/),是在JVM平台进行反应式编程的工具箱
 
 ## Java专题
 - [Java 核心技术专题](http://www.ibm.com/developerworks/cn/java/coretech/?ca=j-r#show-hide)
