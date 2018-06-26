@@ -2,11 +2,14 @@ Book List
 
 ## Java
 
+### Java基础
+### Java高级
+### Java虚拟机
+### Java并发
+### java性能
+
 ## Python
-
-- [Python高级编程](https://item.jd.com/12067698.html),
-[美] Luke Sneeringer 著；宋沄剑，刘磊 译,书中内容都是比较高级的内容
-
+- [Python高级编程](https://item.jd.com/12067698.html),书中内容都是比较高级的内容
 
 ## 机器学习
 
