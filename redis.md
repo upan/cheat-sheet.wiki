@@ -1,10 +1,17 @@
-## Redis
+## Redis 文档
 - [Redis 英文文档](http://redis.io/documentation)
 - [Redis 中文文档](http://www.redis.cn/documentation.html)
 - [Redis 命令速记](http://www.redis.cn/commands.html)
 - [Redis 命令参考](http://redisdoc.com/)
 - [Redis学习手册](http://www.cnblogs.com/stephen-liu74/archive/2012/02/27/2370212.html)
 - [ Redis的部署使用文档 ](http://elain.blog.51cto.com/3339379/705846/)
+
+## Redis Client
+目前支持的Java客户端列表 [http://www.redis.cn/clients.html#java](http://www.redis.cn/clients.html#java)
+
+- [Jedis](https://github.com/xetorthio/jedis)，最常用的Redis客户端
+- [Lettuce](https://github.com/lettuce-io/lettuce-core)，一个线程安全的Redis客户端,因为在SpringBoot2中取代Jedis而名声大噪，内部使用Netty来实现。
+- [Redisson](https://github.com/redisson/redisson)，是架设在Redis基础上的一个Java驻内存数据网格（In-Memory Data Grid）。这里是阿里云对作者的专访: [构建开源企业级Redis客户端之路](https://yq.aliyun.com/articles/603575)
 
 ## Redis中间件
 - [Redis Cluster](http://www.redis.cn/topics/cluster-tutorial.html)，官方集群方案
