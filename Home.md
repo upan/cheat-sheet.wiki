@@ -96,11 +96,11 @@ Welcome to the mylink wiki!
 
 ## 服务配套工程
 
-- 配置管理 zk,console
+###  配置管理 zk,console
     - [Ctrip Apollo](https://github.com/ctripcorp/apollo)是携程框架部门研发的配置管理平台，能够集中化管理应用不同环境、不同集群的          配置，配置修改后能够实时推送到应用端，并且具备规范的权限、流程治理等特性。
     - [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
 
-- 计划任务
+### 计划任务
     - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
         - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
     - [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
@@ -109,75 +109,92 @@ Welcome to the mylink wiki!
        >统一监控，任务高可用以及分片并发处理。
        >Saturn是在当当开源的Elastic Job基础上，结合各方需求和我们的实践见解改良而成。
 
-- 分布式发号器
+### 分布式发号器
    - http://www.importnew.com/22211.html
    - http://www.cnblogs.com/flystar32/p/uuid.html
    - [服务化框架－分布式Unique ID的生成方法一览](http://calvin1978.blogcn.com/articles/uuid.html)
    - [业务系统需要什么样的ID生成器](http://ericliang.info/what-kind-of-id-generator-we-need-in-business-systems/)
    - 小米 [chronos](https://github.com/XiaoMi/chronos)高可用、高性能、提供全局唯一而且严格单调递增timestamp 服务的服务
 
-- 链路跟踪
+### 链路跟踪
    - 阿里鹰眼
    - Google的Drapper
    - 大众点评 CAT
    - 京东 Hydra
    - Twitter -OpenZipkin
-  
 
-- 异步通讯
+### 数据同步
+    - [canal](https://github.com/alibaba/canal),阿里巴巴mysql数据库binlog的增量订阅&消费组件 。
+    - [otter](https://github.com/alibaba/otter),阿里巴巴分布式数据库同步系统(解决中美异地机房)
+
+## 工具与组件
+
+### 异步通讯
     - Netty [site](http://netty.io/) [code](https://github.com/netty/netty),
             [User guide for 4.x](http://netty.io/wiki/user-guide-for-4.x.html)
             Netty提供异步的、事件驱动的网络应用程序框架和工具，用以快速开发高性能、高可靠性的网络服务器和客户端程序。
 
-- 序列化
+###  序列化
     - FastJson [code](https://github.com/alibaba/fastjson)
     - Jackson [site](https://github.com/FasterXML/jackson),文档值得一读
     - Xstream
     - protobuf
     - thrift
 
-- 数据同步
-    - [canal](https://github.com/alibaba/canal),阿里巴巴mysql数据库binlog的增量订阅&消费组件 。
-    - [otter](https://github.com/alibaba/otter),阿里巴巴分布式数据库同步系统(解决中美异地机房)
 
-- 数据库连接池
+
+### 数据库连接池
     - Druid [code](https://github.com/alibaba/druid) ,为监控而生的数据库连接池！
     - C3P0 ,是一个开源的JDBC连接池，它实现了数据源和JNDI绑定，支持JDBC3规范和JDBC2的标准扩展。目前使用它的开源项目有Hibernate，Spring等。
 
-- Web Framwork
-    - Spring MVC
-    - Jersey [https://jersey.java.net/](https://jersey.java.net/)
+### Web Framwork
+- Spring MVC
+- SpringBoot
+- Jersey [https://jersey.java.net/](https://jersey.java.net/)
 
-- 模版引擎
+### 模版引擎
     - FreeMarker
 
-- 日志
+### 日志
     - SLF4J
     - Apache Log4j
     - Apache Log4j 2 [source](https://github.com/apache/logging-log4j2)，升级版本
     - Logback
 
-- 测试
+### 测试
     - 测试工具
         - Junit
     - Mock工具
 
-- 工具类
-    - Apache Commons
+### 工具类
+- 通用
+    - [Apache Commons](http://commons.apache.org/),包含很多常用的 [组件](http://commons.apache.org/components.html)
+        - [Commons Lang](http://commons.apache.org/proper/commons-lang/) 语言层面的增强,当前的稳定版本为3.7
+        ```
+        <dependency>
+           <groupId>org.apache.commons</groupId>
+           <artifactId>commons-lang3</artifactId>
+           <version>3.7</version>
+       </dependency>
+        ```
     - Google guava [source](https://github.com/google/guava)，该项目是 Google 的一个开源项目，包含许多 Google 核心的 Java 常用库
+    - [VJTools](https://github.com/vipshop/vjtools),唯品会关于Java的一些小家底
+
+- HTTP
     - Apache HttpComponents Client 
       [source](https://github.com/apache/httpclient) 
       [site](http://hc.apache.org/),强大的Http请求组件，
       [v4.5.2文档](http://hc.apache.org/httpcomponents-client-ga/tutorial/html/)
-    - Dozer 对象映射利器
+    - [OkHttp](https://github.com/square/okhttp),An HTTP & HTTP/2 client for Android and Java applications.
+    
+- Office
     - [Apache POI](http://poi.apache.org/) - Office文件解析利器 
                Supports OOXML (XLSX, DOCX, PPTX) as well as OLE2 (XLS, DOC or PPT)
+- 其他
+    - Dozer 对象映射利器
 
-- 文件系统
+### 文件系统
     - TFS
 
-- 黑话系列
-    - [微服务&SOA黑话]()
+### 黑话系列
     - [架构黑话](https://github.com/upan/cheat-sheet/wiki/architecture-slang)
-    - [DB黑话]()
-    - [IO黑话]()
