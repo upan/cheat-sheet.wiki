@@ -191,6 +191,9 @@ Welcome to the mylink wiki!
       [site](http://hc.apache.org/),强大的Http请求组件，
       [v4.5.2文档](http://hc.apache.org/httpcomponents-client-ga/tutorial/html/)
     - [OkHttp](https://github.com/square/okhttp),An HTTP & HTTP/2 client for Android and Java applications.
+    - [Jodd HTTP](https://jodd.org/http/)
+      > HTTP is tiny, raw HTTP client - and yet simple and convenient. It offers a simple way to send requests and read 
+      > responses - so to please developers.
     
 - Office
     - [Apache POI](http://poi.apache.org/) - Office文件解析利器 
