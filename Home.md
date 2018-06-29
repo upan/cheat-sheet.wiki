@@ -184,6 +184,7 @@ Welcome to the mylink wiki!
         ```
     - Google guava [source](https://github.com/google/guava)，该项目是 Google 的一个开源项目，包含许多 Google 核心的 Java 常用库
     - [VJTools](https://github.com/vipshop/vjtools),唯品会关于Java的一些小家底
+    - [Jodd](https://github.com/oblac/jodd),一组小巧实用的工具集
 
 - HTTP
     - Apache HttpComponents Client 
