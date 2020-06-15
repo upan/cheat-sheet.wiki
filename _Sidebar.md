@@ -22,6 +22,9 @@
 * [Javascript](https://github.com/upan/cheat-sheet/wiki/Javascript-Project)
 * [Python](https://github.com/upan/cheat-sheet/wiki/Python-Project)
 
+### Architect
+* [Architect](https://github.com/upan/cheat-sheet/wiki/Architect)
+
 ### RPC
 * [RPC](https://github.com/upan/cheat-sheet/wiki/RPC)
 
