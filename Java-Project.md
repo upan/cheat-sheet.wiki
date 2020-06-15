@@ -9,7 +9,13 @@ Java Project
 
 ### 检测插件
 1. [阿里巴巴的P3C](https://github.com/alibaba/p3c)，阿里巴巴代码规范对应的IDE插件。
-2. [SonarLint](https://www.sonarlint.org/),SonarLint是一个IDE扩展，可以帮助您在编写代码时检测和修复质量问题。可以帮助我们检测出代码中的坏味道。
+1. [SonarLint](https://www.sonarlint.org/),SonarLint是一个IDE扩展，可以帮助您在编写代码时检测和修复质量问题。可以帮助我们检测出代码中的坏味道。
+1. [FindBugs](http://findbugs.sourceforge.net/),FindBug 是一款开源的 Java 代码检查工具,遵循 GNU 公共许可协议。它可以检查 Java 类或者 JAR 文件,运行的是 Java 字节码而不是源码,检查原理是:将字节码与一组缺陷模式进行对比来发现可能存在的问题,这些问题包括空指针引用、无限递归循环、死锁等。
+
+作者：沐风雨木
+链接：https://www.jianshu.com/p/e6c264134602
+来源：简书
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
 
 ## 编译和运行
 - javac , [javac使用说明](https://github.com/upan/cheat-sheet/wiki/javac)
