@@ -7,6 +7,10 @@ Java Project
 1. [阿里巴巴Java开发手册](https://github.com/alibaba/p3c),本手册以 Java 开发者为中心视角，划分为编程规约、异常日志、 单元测试、 安全规约、 MySQL 数据库、 工程结构、 设计规约七个维度，再根据内容特征，细分成若干二级子目录。根据约束力强弱及故障敏感性，规约依次分为强制、推荐、参考三大类。 另外还配备了IDE插件。
 1. [唯品会Java开发手册](https://vipshop.github.io/vjtools/#/standard/),项目地址[https://github.com/vipshop/vjtools](https://github.com/vipshop/vjtools)以阿里巴巴Java开发手册为基础，结合唯品会的内部经验，参考《Clean Code》、《Effective Java》等重磅资料，增补了一些条目，同时删减了一些相对不那么通用的规则。另外还贴心的提供了IDE 模版和 Sonar 规则。
 
+### 检测插件
+1. [阿里巴巴的P3C](https://github.com/alibaba/p3c)，阿里巴巴代码规范对应的IDE插件。
+2. [SonarLint](https://www.sonarlint.org/),SonarLint是一个IDE扩展，可以帮助您在编写代码时检测和修复质量问题。可以帮助我们检测出代码中的坏味道。
+
 ## 编译和运行
 - javac , [javac使用说明](https://github.com/upan/cheat-sheet/wiki/javac)
 - java
@@ -14,7 +18,8 @@ Java Project
 ## JDK
 * JDK7 文档 [http://docs.oracle.com/javase/7/docs/api/](http://docs.oracle.com/javase/7/docs/api/)
 * JDK8 文档[http://docs.oracle.com/javase/8/docs/api/](http://docs.oracle.com/javase/8/docs/api/)
-
+* [JDK 14 Documentation](https://docs.oracle.com/en/java/javase/14/)
+* [Java Documentation (官方入口)](https://docs.oracle.com/en/java/index.html)
 ## JVM 官方配置详解
 
 ### 虚拟机参数设置文档
