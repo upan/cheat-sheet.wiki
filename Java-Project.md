@@ -87,6 +87,13 @@ Java Project
 * [Jackson](http://jackson.codehaus.org/), Jackson 是一个 Java 用来处理 JSON 格式数据的类库，性能非常好。[在线文档](https://github.com/FasterXML/jackson-docs)。[整理收集](https://github.com/upan/cheat-sheet/wiki/Jackson)
 * [fastjson](https://github.com/alibaba/fastjson) 是一个性能很好的 Java 语言实现的 JSON 解析器和生成器，来自阿里巴巴的工程师开发。[在线文档](https://github.com/alibaba/fastjson/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)。
 
+## RPC
+* [常用的RPC框架](https://github.com/upan/cheat-sheet/wiki/RPC)
+
+## 本地缓存
+* [Guava-Cache](https://github.com/google/guava),
+* [Caffeine-Cache](https://github.com/ben-manes/caffeine),A high performance caching library for Java 8
+
 ## 日志
 * [Log4J](http://logging.apache.org/log4j/extras/) ,[Log4J 常用配置](https://github.com/upan/cheat-sheet/wiki/log4j-config)
 * [Apache Log4j 2](http://logging.apache.org/log4j/)：对之前版本进行了完全重写。现在的版本具备一个强大的插件和配置架构。
