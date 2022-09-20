@@ -35,3 +35,4 @@
 * [IDEA Shortcut](https://github.com/upan/cheat-sheet/wiki/keymap)
 * [Shell Shortcut](https://github.com/upan/cheat-sheet/wiki/Shell-Shortcut)
 * [Interview](https://github.com/upan/cheat-sheet/wiki/interview)
+* [成长文摘](https://github.com/upan/cheat-sheet/wiki/%E6%88%90%E9%95%BF%E6%96%87%E6%91%98)
