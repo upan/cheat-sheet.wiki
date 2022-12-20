@@ -48,7 +48,23 @@ TODO
 ### 熔断&降级
 TODO
 ## 分布式事务
-解决方案有几种：使用RocketMQ的事务消息
+解决方案有几种：使用RocketMQ的事务消息、分布式事务中间件（如seta）
+### RocketMQ事务消息
+### Seta
+seata 是一款开源的分布式事务解决方案，致力于在微服务架构下提供高性能和简单易用的分布式事务服务。
+官网地址: [http://seata.io/zh-cn/](https://links.jianshu.com/go?to=http%3A%2F%2Fseata.io%2Fzh-cn%2F)
+分布式事务处理过程的一ID+三组件模型：
+#### 一ID:
+Transaction ID XID : 全局唯一的ID
+#### 三组件概念:
+- Transaction Coordinator(TC)-事务协调者 : 维护全局和分支事务的状态，驱动全局事务提交或回滚。
+- Transaction Manager(TM)-事务管理器 : 定义全局事务的范围：开始全局事务、提交或回滚全局事务。
+- Resource Manager(RM)-资源管理器 : 管理分支事务处理的资源，与TC交谈以注册分支事务和报告分支事务的状态，并驱动分支事务提交或回滚。
+
+作者：Shaw_Young
+链接：https://www.jianshu.com/p/b837a090135f
+来源：简书
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
 ## 分布式ID
 TODO
 ## 分库分表
