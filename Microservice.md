@@ -61,10 +61,17 @@ Transaction ID XID : 全局唯一的ID
 - Transaction Manager(TM)-事务管理器 : 定义全局事务的范围：开始全局事务、提交或回滚全局事务。
 - Resource Manager(RM)-资源管理器 : 管理分支事务处理的资源，与TC交谈以注册分支事务和报告分支事务的状态，并驱动分支事务提交或回滚。
 
-作者：Shaw_Young
-链接：https://www.jianshu.com/p/b837a090135f
-来源：简书
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
+#### 处理过程
+![image](https://user-images.githubusercontent.com/9209976/208557840-6e003b6f-278a-4198-b1bc-8463c15ef761.png)
+
+TM向TC申请开启一个全局事务,全局事务创建成功并生成一个全局唯一的XID
+XID在微服务调用链路的上下文中传播
+RM向TC注册分支事务,将其纳入XID对应全局事务的管辖
+TM向TC发起针对XID的全局提交或回滚决议
+TC调度XID下管辖的全部分支事务完成提交或回滚请求
+
+发布说明:[https://github.com/seata/seata/releases](https://links.jianshu.com/go?to=https%3A%2F%2Fgithub.com%2Fseata%2Fseata%2Freleases)
+
 ## 分布式ID
 TODO
 ## 分库分表
