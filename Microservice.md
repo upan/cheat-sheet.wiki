@@ -64,11 +64,11 @@ Transaction ID XID : 全局唯一的ID
 #### 处理过程
 ![image](https://user-images.githubusercontent.com/9209976/208557840-6e003b6f-278a-4198-b1bc-8463c15ef761.png)
 
-TM向TC申请开启一个全局事务,全局事务创建成功并生成一个全局唯一的XID
-XID在微服务调用链路的上下文中传播
-RM向TC注册分支事务,将其纳入XID对应全局事务的管辖
-TM向TC发起针对XID的全局提交或回滚决议
-TC调度XID下管辖的全部分支事务完成提交或回滚请求
+1. TM向TC申请开启一个全局事务,全局事务创建成功并生成一个全局唯一的XID
+1. XID在微服务调用链路的上下文中传播
+1. RM向TC注册分支事务,将其纳入XID对应全局事务的管辖
+1. TM向TC发起针对XID的全局提交或回滚决议
+1. TC调度XID下管辖的全部分支事务完成提交或回滚请求
 
 发布说明:[https://github.com/seata/seata/releases](https://links.jianshu.com/go?to=https%3A%2F%2Fgithub.com%2Fseata%2Fseata%2Freleases)
 
