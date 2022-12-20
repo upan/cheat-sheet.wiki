@@ -48,11 +48,11 @@ TODO
 ### 熔断&降级
 TODO
 ## 分布式事务
-TODO
+解决方案有几种：使用RocketMQ的事务消息
 ## 分布式ID
 TODO
 ## 分库分表
-目前使用最多的解决方案是 
+目前使用最多的解决方案是 sharding-jdbc
 
 ## 消息队列
 TODO
