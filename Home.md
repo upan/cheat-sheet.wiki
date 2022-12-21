@@ -103,11 +103,12 @@ Welcome to the mylink wiki!
     - [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
 
 ### 计划任务
-
-    - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
-        - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
-    - [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
-    - [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台,[文档](https://vipshop.github.io/Saturn/)
+主要有以下几种方案：
+- Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
+- [XXL-Job](https://github.com/xuxueli/xxl-job),xxl-job是由个人开源的一个轻量级分布式任务调度框架 ，主要分为调度中心和执行器两部分，调度中心在启动初始化的时候，会默认生成执行器的RPC代理。
+- [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
+- [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
+- [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台,[文档](https://vipshop.github.io/Saturn/)
        >Saturn (任务调度系统)是唯品会开源的一个分布式任务调度平台，取代传统的Linux Cron/Spring Batch Job的方式，做到全域统一配置，
        >统一监控，任务高可用以及分片并发处理。
        >Saturn是在当当开源的Elastic Job基础上，结合各方需求和我们的实践见解改良而成。
@@ -129,8 +130,9 @@ Welcome to the mylink wiki!
    - Twitter -OpenZipkin
 
 ### 数据同步
-    - [canal](https://github.com/alibaba/canal),阿里巴巴mysql数据库binlog的增量订阅&消费组件 。
-    - [otter](https://github.com/alibaba/otter),阿里巴巴分布式数据库同步系统(解决中美异地机房)
+
+   - [canal](https://github.com/alibaba/canal),阿里巴巴mysql数据库binlog的增量订阅&消费组件 。
+   - [otter](https://github.com/alibaba/otter),阿里巴巴分布式数据库同步系统(解决中美异地机房)
 
 ## 工具与组件
 
