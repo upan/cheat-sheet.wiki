@@ -106,8 +106,9 @@ Welcome to the mylink wiki!
 主要有以下几种方案：
 - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
 - [XXL-Job](https://github.com/xuxueli/xxl-job),xxl-job是由个人开源的一个轻量级分布式任务调度框架 ，主要分为调度中心和执行器两部分，调度中心在启动初始化的时候，会默认生成执行器的RPC代理。
-- [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
 - [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
+- [PowerJob](https://github.com/PowerJob/PowerJob),新一代分布式任务调度与计算框架，支持CRON、API、固定频率、固定延迟等调度策略，提供工作流来编排任务解决依赖关系，使用简单，功能强大，文档齐全。作者借鉴了SchedulerX 2.0开发的任务调用系统 。作者介绍https://cloud.tencent.com/developer/article/1824225
+- [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
 - [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台,[文档](https://vipshop.github.io/Saturn/)
        >Saturn (任务调度系统)是唯品会开源的一个分布式任务调度平台，取代传统的Linux Cron/Spring Batch Job的方式，做到全域统一配置，
        >统一监控，任务高可用以及分片并发处理。
