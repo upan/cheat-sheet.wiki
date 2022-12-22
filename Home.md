@@ -75,7 +75,7 @@ Welcome to the mylink wiki!
 
 ## 服务化
 
-- RPC & 服务治理 
+###  RPC & 服务治理 
     - [Spring Cloud](http://projects.spring.io/spring-cloud/) ,Spring Cloud 为开发者提供了在分布式系统（如配置管理、服务发现、断路器、智能路由、微代理、控制总线、一次性 Token、全局锁、决策竞选、分布式会话和集群状态）操作的开发工具。使用 Spring Cloud 开发者可以快速实现上述这些模式。
     - Dubbo [code](https://github.com/alibaba/dubbo) 阿里巴巴开源的分布式服务框架
     - DubboX [code](https://github.com/dangdangdotcom/dubbox)，当当在dubbo基础上提供的增强版本
@@ -89,7 +89,7 @@ Welcome to the mylink wiki!
     - [Tars](https://github.com/Tencent/Tars),Tars腾讯开源的基于名字服务使用Tars协议的高性能RPC开发框架，配套一体化的运营管理平台，并通过伸缩调度，实现运维半托管服务。
     - [sofa-rpc](https://github.com/alipay/sofa-rpc),SOFARPC 是一个高可扩展性、高性能、生产级的 Java RPC 框架。在蚂蚁金服 SOFARPC 已经经历了十多年及五代版本的发展。SOFARPC 致力于简化应用之间的 RPC 调用，为应用提供方便透明、稳定高效的点对点远程服务调用方案。为了用户和开发者方便的进行功能扩展，SOFARPC 提供了丰富的模型抽象和可扩展接口，包括过滤器、路由、负载均衡等等。同时围绕 SOFARPC 框架及其周边组件提供丰富的微服务治理方案。SOFARPC 最早源于阿里内部的 HSF。
 
-- 服务发现
+###  服务发现
 
     - Zookeeper [source](https://github.com/apache/zookeeper)  [总结](https://github.com/upan/cheat-sheet/wiki/ZooKeeper)
     - [Consul](https://github.com/hashicorp/consul)，Motan在使用,据说官方自己都没大量使用。
@@ -99,15 +99,21 @@ Welcome to the mylink wiki!
 
 ###  配置管理 zk,console
 
-    - [Ctrip Apollo](https://github.com/ctripcorp/apollo)是携程框架部门研发的配置管理平台，能够集中化管理应用不同环境、不同集群的          配置，配置修改后能够实时推送到应用端，并且具备规范的权限、流程治理等特性。
-    - [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
+- [Ctrip Apollo](https://github.com/ctripcorp/apollo)是携程框架部门研发的配置管理平台，能够集中化管理应用不同环境、不同集群的          配置，配置修改后能够实时推送到应用端，并且具备规范的权限、流程治理等特性。
+- [Nacos-Config](https://github.com/alibaba/nacos),Nacos 致力于帮助您发现、配置和管理微服务。Nacos 提供了一组简单易用的特性集，帮助您快速实现动态服务发现、服务配置、服务元数据及流量管理。
+- consul
+- eureca
+- [Spring-Cloud-Config](Spring-Cloud-Config)
+- [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
 
 ### 计划任务
 主要有以下几种方案：
 - Quartz Scheduler [code](https://github.com/quartz-scheduler/quartz)
-- [XXL-Job](https://github.com/xuxueli/xxl-job),xxl-job是由个人开源的一个轻量级分布式任务调度框架 ，主要分为调度中心和执行器两部分，调度中心在启动初始化的时候，会默认生成执行器的RPC代理。
+- [XXL-Job](https://github.com/xuxueli/xxl-job),xxl-job是由个人开源的一个轻量级分布式任务调度框架 ，主要分为调度中心和执行器两部分，调度中心在启动初始化的时候，会默认生成执行器的RPC代理。目前使用者计较多。
 - [Elastic-Job](https://github.com/elasticjob/elastic-job-lite),是一个基于 **Quartz** 和 **Zookeeper** 分布式调度解决方案,之前为当当开源，后开发人员跳槽京东后变更为独立项目
-- [PowerJob](https://github.com/PowerJob/PowerJob),新一代分布式任务调度与计算框架，支持CRON、API、固定频率、固定延迟等调度策略，提供工作流来编排任务解决依赖关系，使用简单，功能强大，文档齐全。作者借鉴了SchedulerX 2.0开发的任务调用系统 。作者介绍https://cloud.tencent.com/developer/article/1824225
+- [PowerJob](https://github.com/PowerJob/PowerJob),新一代分布式任务调度与计算框架，支持CRON、API、固定频率、固定延迟等调度策略，提供工作流来编排任务解决依赖关系，使用简单，功能强大，文档齐全。作者借鉴了SchedulerX 2.0开发的任务调用系统 。
+> 作者介绍https://cloud.tencent.com/developer/article/1824225，
+> 中文介绍：https://github.com/PowerJob/PowerJob/blob/master/README_zhCN.md
 - [TBSchedule](https://github.com/taobao/TBSchedule)淘宝开源的一个简洁的分布式任务调度引擎，开源较早现在貌似已经无人维护
 - [Saturn](https://github.com/vipshop/Saturn),唯品会开源的一个分布式作业调度平台,[文档](https://vipshop.github.io/Saturn/)
        >Saturn (任务调度系统)是唯品会开源的一个分布式任务调度平台，取代传统的Linux Cron/Spring Batch Job的方式，做到全域统一配置，
