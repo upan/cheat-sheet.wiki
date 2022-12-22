@@ -93,7 +93,7 @@ Welcome to the mylink wiki!
 - [Nacos-Naming](https://github.com/alibaba/nacos),Nacos的Naming模块提供了服务注册与发现的能力
 - [Consul](https://github.com/hashicorp/consul)，Motan在使用,据说官方自己都没大量使用。
 - [etcd](https://github.com/coreos/etcd/) 是一个应用在分布式环境下的 key/value 存储服务。
-- [Eureka](https://github.com/Netflix/eureka),Netflix 开源的服务注册与发现、负载均衡、故障转移的中间件。
+- [Eureka](https://github.com/Netflix/eureka),Netflix 开源的服务注册与发现、负载均衡、故障转移的中间件。[架构介绍](https://baijiahao.baidu.com/s?id=1711887544400957664&wfr=spider&for=pc)
 
 ## 服务配套工程
 
