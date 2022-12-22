@@ -101,9 +101,8 @@ Welcome to the mylink wiki!
 
 - [Ctrip Apollo](https://github.com/ctripcorp/apollo)是携程框架部门研发的配置管理平台，能够集中化管理应用不同环境、不同集群的          配置，配置修改后能够实时推送到应用端，并且具备规范的权限、流程治理等特性。
 - [Nacos-Config](https://github.com/alibaba/nacos),Nacos 致力于帮助您发现、配置和管理微服务。Nacos 提供了一组简单易用的特性集，帮助您快速实现动态服务发现、服务配置、服务元数据及流量管理。
-- consul
 - eureca
-- [Spring-Cloud-Config](Spring-Cloud-Config)
+- [Spring-Cloud-Config](https://github.com/spring-cloud/spring-cloud-config)，Spring Cloud Config为分布式系统中的外部配置提供服务器和客户端支持。
 - [Disconf](https://github.com/knightliao/disconf),前百度员工开发的分布式配置管理平台
 
 ### 计划任务
