@@ -9,6 +9,7 @@
 
 #### 面试宝典
 - [2022-Java面试宝典收藏版](https://blog.csdn.net/weixin_45285213/article/details/123859713)
+- [JavaGuide](https://javaguide.cn/)
 
 #### 算法
 - [ciaoshen](http://www.ciaoshen.com)
