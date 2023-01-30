@@ -7,6 +7,9 @@
 - [Java-Interview 中文](https://github.com/crossoverJie/Java-Interview)
 - [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns)
 
+#### 面试宝典
+- [2022-Java面试宝典收藏版](https://blog.csdn.net/weixin_45285213/article/details/123859713)
+
 #### 算法
 - [ciaoshen](http://www.ciaoshen.com)
 
