@@ -14,6 +14,9 @@
 - [JavaGuide面试突击版](https://snailclimb.gitee.io/javaguide-interview/)
 
 #### 算法
+- [算法可视化](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)，主要对各种数据结构很友好，我们能够清晰的看到数据插入、删除、查看时候的动态演示，当然也包含算法，不过相对于前两个网站来说，这个更适合去熟悉数据结构，比如树。
+- [算法可视化-algorithm-visualizer](https://algorithm-visualizer.org/backtracking/hamiltonean-cycles),其github仓库为：https://github.com/algorithm-visualizer/algorithm-visualizer
+- [数据结构和算法可视化](https://visualgo.net/zh)，该网址能够方便的去查看已有的算法运算过程，并且能够把算法文字化，通过动图与文字结合的形式，让我们更容易的理解算法的本质。
 - [ciaoshen](http://www.ciaoshen.com)
 
 #### 帖子
