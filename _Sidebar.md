@@ -3,7 +3,9 @@
 * [RPC](https://github.com/upan/cheat-sheet/wiki/RPC)
 
 ### Architect
+* [Cloud](https://github.com/upan/cheat-sheet/wiki/Cloud)
 * [Architect](https://github.com/upan/cheat-sheet/wiki/Architect)
+
 
 ### 项目
 * [Java](https://github.com/upan/cheat-sheet/wiki/Java-Project)
