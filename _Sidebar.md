@@ -17,6 +17,7 @@
 ### 存储
 * [MySQL](https://github.com/upan/cheat-sheet/wiki/MySQL)
 * [Redis](https://github.com/upan/cheat-sheet/wiki/redis)
+* [Elasticsearch](https://github.com/upan/cheat-sheet/wiki/Elasticsearch)
 * [NoSQL](https://github.com/upan/cheat-sheet/wiki/NoSQL)
 
 ### 站点
