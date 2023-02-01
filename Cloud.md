@@ -14,3 +14,6 @@
 - [10个最佳的Kubernetes工具](https://developer.aliyun.com/article/977020)
 - [选型必看：Kubernetes 应用程序部署工具应该选哪些？](https://www.infoq.cn/article/egoeff3phlxxhn765pu0)
 
+## 其他
+- [KubeSphere简介](https://blog.csdn.net/weixin_43628257/article/details/123045417)
+
