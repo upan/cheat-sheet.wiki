@@ -9,6 +9,8 @@
 
 ## 生态工具
 - [Kubernetes必备工具（2021版）](https://www.51cto.com/article/683305.html)
+- [51个有用的Kubernetes工具](https://www.kubernetes.org.cn/7388.html)
 - [选型必看：Kubernetes 应用程序部署工具应该选哪些？](https://cloud.tencent.com/developer/news/731118)
 - [10个最佳的Kubernetes工具](https://developer.aliyun.com/article/977020)
+- [选型必看：Kubernetes 应用程序部署工具应该选哪些？](https://www.infoq.cn/article/egoeff3phlxxhn765pu0)
 
